@@ -29,6 +29,8 @@
   "MAGE5E.MageDice": "Mage dice",
   "MAGE5E.ParadoxDice": "Paradox dice",
   "MAGE5E.Pool": "Pool",
+  "MAGE5E.Critical": "Critical",
+  "MAGE5E.PossibleCritical": "Possible Critical",
   "MAGE5E.ParadoxCritical": "Paradox Critical",
   "MAGE5E.PossibleParadoxCritical": "Possible Paradox Critical",
   "MAGE5E.ParadoxFailure": "Paradox Failure",

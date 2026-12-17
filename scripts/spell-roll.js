@@ -15,26 +15,53 @@ export function splitPool(pool, paradox) {
   return { total, mageDice: total - paradoxDice, paradoxDice }
 }
 
-/** Result-card labels. Returns the label keys to show, plus whether Potential Backlash is added. */
+/**
+ * Result-card labels from the dice counts. Returns the labels to show (in order) and whether
+ * Potential Backlash is added. Paradox Critical wins over Paradox Failure: one label, not both.
+ * With a difficulty set, the critical labels also need the roll to succeed.
+ */
 export function spellLabels({ tens, paradoxTens, paradoxOnes, total, difficulty, paradox }) {
   const difficultySet = difficulty > 0
+  const succeeds = !difficultySet || total >= difficulty
   const labels = []
-  if (tens >= 2 && paradoxTens >= 1) {
+  const paradoxCritical = tens >= 2 && paradoxTens >= 1 && succeeds
+  if (paradoxCritical) {
     labels.push({
       cls: 'messy-critical',
       key: difficultySet ? 'MAGE5E.ParadoxCritical' : 'MAGE5E.PossibleParadoxCritical'
     })
+  } else if (tens >= 2 && succeeds) {
+    labels.push({
+      cls: 'critical-success',
+      key: difficultySet ? 'MAGE5E.Critical' : 'MAGE5E.PossibleCritical'
+    })
   }
-  if (paradoxOnes >= 1 && (!difficultySet || total < difficulty)) {
+  const paradoxFailure = paradoxOnes >= 1 && !paradoxCritical && (!difficultySet || total < difficulty)
+  if (paradoxFailure) {
     labels.push({
       cls: 'bestial-failure',
       key: difficultySet ? 'MAGE5E.ParadoxFailure' : 'MAGE5E.PossibleParadoxFailure'
     })
   }
-  const backlash = labels.length > 0 && paradox >= PARADOX_MAX
+  // A 1 on a Paradox die counts even when the roll succeeded
+  const backlash = paradox >= PARADOX_MAX && (paradoxCritical || paradoxOnes >= 1)
   return { labels, backlash }
 }
 
+/** Count tens and ones on the roll's Mage and Paradox dice, ignoring rerolled/discarded dice. */
+export function countDice(terms) {
+  const live = (term) => (term.results ?? []).filter((r) => r.active !== false && !r.discarded)
+  const of = (letter) => terms.filter((t) => t.denomination === letter).flatMap(live)
+  const paradoxDice = of(PARADOX_DIE)
+  const mageDice = of(MAGE_DIE)
+  const tens = (list) => list.filter((r) => r.result === 10).length
+  return {
+    tens: tens(paradoxDice) + tens(mageDice),
+    paradoxTens: tens(paradoxDice),
+    paradoxOnes: paradoxDice.filter((r) => r.result === 1).length,
+    diceFound: paradoxDice.length + mageDice.length
+  }
+}
 function getRollClass() {
   return CONFIG.Dice.rolls.find((cls) => cls.name === 'WOD5eRoll') ?? CONFIG.Dice.rolls[0]
 }
@@ -184,47 +211,44 @@ export async function rollSpell({ actor, sphere, rote = null }) {
   return roll
 }
 
-// Add Paradox labels to the chat card. WoD5E picks labels per game system and has no hook,
-// so the labels are added to the rendered card. Needs the roll options saved on the message.
+// Add Paradox labels to the chat card. WoD5E picks labels per game system (Mage falls to its
+// plain label) and has no hook, so the labels are added to the rendered card.
 function addParadoxLabels(message, html) {
-  const root = html instanceof HTMLElement ? html : html?.[0]
-  const roll = message.rolls?.[0]
-  const info = roll?.options?.[MODULE_ID]
-  const base = root?.querySelector?.('.roll-result-label')
-  if (!info || !base || base.dataset.mage5eLabels) return
-  base.dataset.mage5eLabels = '1'
+  try {
+    const root = html instanceof HTMLElement ? html : html?.[0]
+    const roll = message.rolls?.[0]
+    if (!root?.querySelector || !roll?.terms) return
+    const counts = countDice(roll.terms)
+    // Only Mage spell rolls: they carry Mage or Paradox dice
+    if (!counts.diceFound) return
+    const base = root.querySelector('.roll-result-label') ?? root.querySelector('.dice-result')
+    if (!base || root.querySelector('.mage5e-label')) return
 
-  const live = (term) => term.results.filter((r) => r.active && !r.discarded)
-  const paradoxResults = roll.terms
-    .filter((t) => t.denomination === PARADOX_DIE)
-    .flatMap(live)
-  const allResults = roll.terms
-    .filter((t) => t.denomination === PARADOX_DIE || t.denomination === MAGE_DIE)
-    .flatMap(live)
+    const { labels, backlash } = spellLabels({
+      ...counts,
+      total: Number(roll.total) || 0,
+      difficulty: parseInt(roll.options?.difficulty) || 0,
+      paradox: Number(
+        roll.options?.[MODULE_ID]?.paradox ?? message.speakerActor?.system?.paradox?.value ?? 0
+      )
+    })
 
-  const { labels, backlash } = spellLabels({
-    tens: allResults.filter((r) => r.result === 10).length,
-    paradoxTens: paradoxResults.filter((r) => r.result === 10).length,
-    paradoxOnes: paradoxResults.filter((r) => r.result === 1).length,
-    total: roll.total,
-    difficulty: parseInt(roll.options.difficulty) || 0,
-    paradox: info.paradox
-  })
-
-  const lines = labels.map((l) => ({ cls: l.cls, text: game.i18n.localize(l.key) }))
-  if (backlash) {
-    lines.push({ cls: 'bestial-failure', text: game.i18n.localize('MAGE5E.PotentialBacklash') })
-  }
-  let anchor = base
-  for (const line of lines) {
-    const div = document.createElement('div')
-    div.className = `roll-result-label ${line.cls}`
-    div.textContent = line.text
-    anchor.after(div)
-    anchor = div
+    const lines = labels.map((l) => ({ cls: l.cls, text: game.i18n.localize(l.key) }))
+    if (backlash) {
+      lines.push({ cls: 'bestial-failure', text: game.i18n.localize('MAGE5E.PotentialBacklash') })
+    }
+    let anchor = base
+    for (const line of lines) {
+      const div = document.createElement('div')
+      div.className = `roll-result-label mage5e-label ${line.cls}`
+      div.textContent = line.text
+      anchor.after(div)
+      anchor = div
+    }
+  } catch (err) {
+    console.error(`${MODULE_ID} | Could not add Paradox labels to the chat card`, err)
   }
 }
-
 /** Call once from main.js at module load. */
 export function setupSpellRollHooks() {
   Hooks.on('renderChatMessageHTML', addParadoxLabels)
