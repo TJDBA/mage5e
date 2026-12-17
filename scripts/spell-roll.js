@@ -215,19 +215,21 @@ export async function rollSpell({ actor, sphere, rote = null }) {
   return roll
 }
 
-// Add Paradox labels to the chat card. WoD5E picks labels per game system (Mage falls to its
-// plain label) and has no hook, so the labels are added to the rendered card.
+// Paradox labels on the chat card, shown the way the old system fork did it: the first label
+// takes over WoD5E's result line (its text and colour), and Potential Backlash is a bold line
+// inside it. WoD5E 5.3.29 picks labels per game system with no hook, so this runs on the card.
 function addParadoxLabels(message, html) {
   try {
     const root = html instanceof HTMLElement ? html : html?.[0]
     const roll = message.rolls?.[0]
     if (!root?.querySelector || !roll?.terms) return
     const counts = countDice(roll.terms)
-    console.debug(` | spell label check`, message.id, counts)
     // Only Mage spell rolls: they carry Mage or Paradox dice
     if (!counts.diceFound) return
-    const base = root.querySelector('.roll-result-label') ?? root.querySelector('.dice-result')
-    if (!base || root.querySelector('.mage5e-label')) return
+    const base = root.querySelector('.dice-result .roll-result-label')
+    console.log(`${MODULE_ID} | spell label check`, message.id, counts, base ? 'label found' : 'NO label')
+    if (!base || base.dataset.mage5eLabels) return
+    base.dataset.mage5eLabels = '1'
 
     const { labels, backlash } = spellLabels({
       ...counts,
@@ -237,18 +239,19 @@ function addParadoxLabels(message, html) {
         roll.options?.[MODULE_ID]?.paradox ?? message.speakerActor?.system?.paradox?.value ?? 0
       )
     })
+    if (!labels.length && !backlash) return
 
-    const lines = labels.map((l) => ({ cls: l.cls, text: game.i18n.localize(l.key) }))
-    if (backlash) {
-      lines.push({ cls: 'bestial-failure', text: game.i18n.localize('MAGE5E.PotentialBacklash') })
+    if (labels.length) {
+      base.className = `roll-result-label ${labels[0].cls}`
+      base.textContent = labels.map((l) => game.i18n.localize(l.key)).join(' / ')
     }
-    let anchor = base
-    for (const line of lines) {
+    if (backlash) {
       const div = document.createElement('div')
-      div.className = `roll-result-label mage5e-label ${line.cls}`
-      div.textContent = line.text
-      anchor.after(div)
-      anchor = div
+      div.className = 'potential-backlash'
+      const strong = document.createElement('strong')
+      strong.textContent = game.i18n.localize('MAGE5E.PotentialBacklash')
+      div.append(strong)
+      base.append(div)
     }
   } catch (err) {
     console.error(`${MODULE_ID} | Could not add Paradox labels to the chat card`, err)
