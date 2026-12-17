@@ -1,0 +1,82 @@
+/* Mage: the Ascension 5e (WoD5E) module styles. Every rule is scoped to the Mage sheet. */
+
+/* Filled dots: royal purple with a gold rim (attributes, skills, Spheres, Arete, Hubris, Quiet) */
+.application.sheet.actor.mage5e .resource-value .resource-value-step.active,
+.application.sheet.actor.mage5e .resource-value-static .resource-value-static-step.active {
+  background: #5b2a86;
+  background-color: #5b2a86;
+  border: 2px solid #d4af37;
+  box-sizing: border-box;
+}
+
+/* Paradox dots: burgundy with a teal rim */
+.application.sheet.actor.mage5e .paradox .resource-value .resource-value-step.active {
+  background: #800020;
+  background-color: #800020;
+  border: 2px solid #008080;
+  box-sizing: border-box;
+}
+
+.application.sheet.actor.mage5e .permanent-paradox,
+.application.sheet.actor.mage5e .quintessence-counter {
+  flex: 1;
+  align-items: center;
+  text-align: center;
+}
+
+.application.sheet.actor.mage5e .permanent-paradox input,
+.application.sheet.actor.mage5e .quintessence-counter input {
+  width: 60px;
+  text-align: center;
+}
+
+/* Spheres tab: same layout as the Vampire Disciplines tab, with the five dots kept on one row */
+.application.sheet.actor.mage5e .mage-spheres .power-resource-dots {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.application.sheet.actor.mage5e .mage-spheres .resource-value {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.application.sheet.actor.mage5e .mage-spheres .powers-display-tree ul:before,
+.application.sheet.actor.mage5e .mage-spheres .powers-display-tree li:before {
+  background-color: #d4af37;
+}
+
+.application.sheet.actor.mage5e .mage-spheres .powers-display-tree .icon.selected {
+  background-color: #5b2a86;
+  border-color: #d4af37;
+}
+
+.application.sheet.actor.mage5e .mage-spheres .discipline-description {
+  margin-bottom: 5px;
+}
+
+.application.sheet.actor.mage5e .avatar-ratings,
+.application.sheet.actor.mage5e .avatar-details {
+  flex: 1;
+  gap: 12px;
+}
+
+/* Chat card dice (module classes only) */
+img.mage5e-mage-dice,
+img.mage5e-paradox-dice {
+  border-radius: 3px;
+}
+img.mage5e-paradox-dice {
+  box-shadow: 0 0 3px rgba(216, 0, 90, 0.6);
+}
+.dice-tooltip .dice-rolls .roll.d10.mage5e-paradox-die {
+  background: #800020;
+  -webkit-mask: url('/icons/svg/d10-grey.svg') center / contain no-repeat;
+  mask: url('/icons/svg/d10-grey.svg') center / contain no-repeat;
+  color: #40c8c8;
+  font-weight: bold;
+  text-shadow: none;
+  filter: none;
+}
