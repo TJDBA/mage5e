@@ -1,0 +1,62 @@
+<section class='tab {{ tab.cssClass }}' data-tab='{{ tab.id }}' data-group='{{ tab.group }}'>
+  <div class='item-list mage-spheres'>
+    <div class='flexrow flex-center'>
+      <div class='item-header'>{{localize 'MAGE5E.Spheres'}}</div>
+    </div>
+    <ul class='powers-display-tree category'>
+      {{#each spheres as |sphere|}}
+        <li class='sphere-row' data-sphere='{{ sphere.key }}'>
+          <span class='parent flexrow flex-center'>
+            <span class='select-label'>{{ sphere.label }}</span>
+            <div class='item-controls'>
+              {{!-- Placeholder: spell rolls arrive in a later step --}}
+              <a
+                class='rollable sphere-dice'
+                data-action='mageSphereRoll'
+                data-sphere='{{ sphere.key }}'
+                title="{{localize 'MAGE5E.RollSphere'}}"
+              >
+                <i class='fa-solid fa-dice-d10'></i>
+              </a>
+            </div>
+            <div class='power-resource-dots'>
+              <div
+                class='resource-value'
+                data-value='{{ sphere.value }}'
+                data-name='system.spheres.{{ sphere.key }}.value'
+              >
+                <span class='resource-value-empty' data-action='dotCounterEmpty'></span>
+                {{#numLoop 5}}
+                  <span
+                    class='resource-value-step'
+                    data-action='dotCounterChange'
+                    data-index='{{ this }}'
+                  ></span>
+                {{/numLoop}}
+              </div>
+            </div>
+          </span>
+          {{#if sphere.rotes.length}}
+            <ul>
+              {{#each sphere.rotes as |rote|}}
+                <li class='flexrow flex-center'>
+                  <a class='select-label' data-action='itemOpen' data-item-id='{{ rote.id }}'>{{ rote.name }}</a>
+                  <div class='item-controls'>
+                    <a
+                      class='item-control item-delete'
+                      data-action='itemDelete'
+                      data-item-id='{{ rote.id }}'
+                      title="{{localize 'WOD5E.Delete'}}"
+                    >
+                      <i class='fas fa-trash'></i>
+                    </a>
+                  </div>
+                </li>
+              {{/each}}
+            </ul>
+          {{/if}}
+        </li>
+      {{/each}}
+    </ul>
+  </div>
+</section>

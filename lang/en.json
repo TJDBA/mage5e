@@ -10,5 +10,18 @@
   "MAGE5E.Spheres.mind": "Mind",
   "MAGE5E.Spheres.prime": "Prime",
   "MAGE5E.Spheres.spirit": "Spirit",
-  "MAGE5E.Spheres.time": "Time"
+  "MAGE5E.Spheres.time": "Time",
+  "MAGE5E.Spheres": "Spheres",
+  "MAGE5E.Arete": "Arete",
+  "MAGE5E.AreteTab": "Arete and Hubris",
+  "MAGE5E.Paradox": "Paradox",
+  "MAGE5E.PermanentParadox": "Permanent Paradox",
+  "MAGE5E.Quintessence": "Quintessence",
+  "MAGE5E.Hubris": "Hubris",
+  "MAGE5E.Quiet": "Quiet",
+  "MAGE5E.Faction": "Faction",
+  "MAGE5E.NoFaction": "None (drop a Faction on the sheet)",
+  "MAGE5E.RollSphere": "Roll this Sphere",
+  "MAGE5E.RollsLater": "Spell rolls are not available yet.",
+  "MAGE5E.NoPermission": "You do not have permission to change {name}."
 }

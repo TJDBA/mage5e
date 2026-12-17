@@ -1,0 +1,67 @@
+{{!-- Mage Sheet Header --}}
+<header
+  class='actor-header'
+  {{#if headerbg}}
+    style="background: url({{ headerbg }}) center;"
+  {{/if}}
+>
+  <div class='header-fields'>
+    <div class='header-fields-left'>
+      {{!-- Health Tracker --}}
+      {{> "systems/wod5e/display/shared/actors/parts/health.hbs"}}
+      {{!-- Willpower Tracker --}}
+      {{> "systems/wod5e/display/shared/actors/parts/willpower.hbs"}}
+    </div>
+  </div>
+  <!-- Middle of the header -->
+  {{> "systems/wod5e/display/shared/actors/parts/header-profile.hbs"}}
+  <div class='header-fields'>
+    <div class='header-fields-right'>
+      <div class='flexcol'>
+        <div class='field-section flexrow'>
+          <div class='flexrow nowrap flexend'>
+            <div class='flexcol shared-row'>
+              <label class='resource-label field-header'>{{localize 'MAGE5E.Faction'}}</label>
+              <div class='resource resource-content'>
+                {{#if faction}}
+                  <span class='data-item nowrap clickable' data-action='itemOpen' data-item-id='{{ faction.id }}'>{{ faction.name }}</span>
+                {{else}}
+                  <span class='data-item nowrap'>{{localize 'MAGE5E.NoFaction'}}</span>
+                {{/if}}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class='flexcol field-section'>
+          <label class='resource-label field-header'>{{localize 'MAGE5E.Paradox'}}</label>
+          <div class='flexrow'>
+            {{> "modules/mage5e/templates/actors/parts/paradox.hbs"}}
+          </div>
+          <div class='flexrow'>
+            <div class='flexcol permanent-paradox'>
+              <label class='resource-label field-header'>{{localize 'MAGE5E.PermanentParadox'}}</label>
+              <input
+                class='resource'
+                type='number'
+                min='0'
+                max='5'
+                name='system.paradox.permanent'
+                value='{{ paradox.permanent }}'
+              />
+            </div>
+            <div class='flexcol quintessence-counter'>
+              <label class='resource-label field-header'>{{localize 'MAGE5E.Quintessence'}}</label>
+              <input
+                class='resource'
+                type='number'
+                min='0'
+                name='system.quintessence.value'
+                value='{{ quintessence.value }}'
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
