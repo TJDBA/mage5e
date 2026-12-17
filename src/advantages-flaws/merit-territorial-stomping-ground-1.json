@@ -1,0 +1,21 @@
+{
+  "name": "Stomping Ground (●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "Q31Y6VR6GwqfnrHn",
+  "system": {
+    "description": "<p>●\tStomping Ground: You know your domain (no more than a half dozen city blocks) like the back of your hand. Roll one more die any time you roll for any test related to local knowledge.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 1,
+    "macroid": ""
+  },
+  "_id": "wHVa6C6DmWfarWFc",
+  "_key": "!items!wHVa6C6DmWfarWFc",
+  "sort": 100000
+}

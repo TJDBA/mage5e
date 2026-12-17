@@ -1,0 +1,21 @@
+{
+  "name": "Mighty Avatar (●●●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "3PisEar3P4pkjg5k",
+  "system": {
+    "description": "<p>●●●● Mighty Avatar: Your Avatar is especially mighty. Your capacity for Quintessence Empowerment is equal to two more than normal.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 4,
+    "macroid": ""
+  },
+  "_id": "OfqKennxFh4N7TRr",
+  "_key": "!items!OfqKennxFh4N7TRr",
+  "sort": 200000
+}

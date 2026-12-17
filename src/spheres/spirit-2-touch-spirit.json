@@ -1,0 +1,18 @@
+{
+  "name": "Touch Spirit",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "gKV9KgjGpsaNz4xZ",
+  "system": {
+    "description": "<p>The mage can affect small things on the other side of the Gauntlet.</p>",
+    "level": 2,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "iDZ5GoFoSFII6iLt",
+  "_key": "!items!iDZ5GoFoSFII6iLt"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Transmute Major Forces",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-forces.webp",
+  "folder": "Jt3Zk2O0IB538Fv9",
+  "system": {
+    "description": "<p>The mage can use their power on nearly all Forces Patterns within their surroundings, summoning storms of fire, massive charges or electricity, shadows that blot out entire city blocks, and typhoons even in the midst of a calm day.</p>",
+    "level": 5,
+    "sphere": "forces",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "78"
+    }
+  },
+  "_id": "vecqVhthIlpV87oQ",
+  "_key": "!items!vecqVhthIlpV87oQ"
+}

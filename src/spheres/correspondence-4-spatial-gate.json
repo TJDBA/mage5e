@@ -1,0 +1,18 @@
+{
+  "name": "Spatial Gate",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-correspondence.webp",
+  "folder": "ivkHL4kGRYSNatzo",
+  "system": {
+    "description": "<p>Make openings between one place and another by connecting space allowing travel between locations. More success can make the opening bigger or last longer.</p>",
+    "level": 4,
+    "sphere": "correspondence",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "76"
+    }
+  },
+  "_id": "CKsfMzyD54vUO6fh",
+  "_key": "!items!CKsfMzyD54vUO6fh"
+}

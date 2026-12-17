@@ -1,0 +1,21 @@
+{
+  "name": "Capacious Avatar (●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "3PisEar3P4pkjg5k",
+  "system": {
+    "description": "<p>●●\tCapacious Avatar: Your Avatar is unusually capacious. Your capacity for Quintessence Empowerment is equal to one more than normal.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 2,
+    "macroid": ""
+  },
+  "_id": "5UkrJFPunFbFtC1G",
+  "_key": "!items!5UkrJFPunFbFtC1G",
+  "sort": 100000
+}

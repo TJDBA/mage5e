@@ -1,0 +1,18 @@
+{
+  "name": "Transform Self",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "NiwdodXUqu6xiNqp",
+  "system": {
+    "description": "<p>The mage can transform their own pattern, allowing them to assume the shape of an animal of similar size or mass or transform their physical features to resemble another human.</p>",
+    "level": 4,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "5ouLQW2EQs4oJQcE",
+  "_key": "!items!5ouLQW2EQs4oJQcE"
+}

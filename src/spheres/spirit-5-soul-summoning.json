@@ -1,0 +1,18 @@
+{
+  "name": "Soul Summoning",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "IG8VItAjCifEDIYq",
+  "system": {
+    "description": "<p>Souls can be created or altered which can then be used for living things created from other spheres.</p>",
+    "level": 5,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "irhbAzrj7yE8LtQx",
+  "_key": "!items!irhbAzrj7yE8LtQx"
+}

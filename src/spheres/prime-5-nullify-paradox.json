@@ -1,0 +1,18 @@
+{
+  "name": "Nullify Paradox",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-prime.webp",
+  "folder": "8bCb1gVr2selpipE",
+  "system": {
+    "description": "<p>Remove temporary paradox.</p>",
+    "level": 5,
+    "sphere": "prime",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "LPxJNSBApxdNBA3x",
+  "_key": "!items!LPxJNSBApxdNBA3x"
+}

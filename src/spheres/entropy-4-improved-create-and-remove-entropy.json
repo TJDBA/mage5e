@@ -1,0 +1,18 @@
+{
+  "name": "Improved Create and Remove Entropy",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-entropy.webp",
+  "folder": "dUr5SV4p6pbalzQX",
+  "system": {
+    "description": "<p>An improved form of the Rank 3 ability, this now allows you to introduce disorder or order for an unpredictable pattern such as a living being. Making it possible for that person to be plagued with stubbing their toe or more nefarious ends. Such influence, as noted above, inflicts or heals aggravated damage.</p>",
+    "level": 4,
+    "sphere": "entropy",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "77"
+    }
+  },
+  "_id": "MOfYMjRtfiW97ICe",
+  "_key": "!items!MOfYMjRtfiW97ICe"
+}

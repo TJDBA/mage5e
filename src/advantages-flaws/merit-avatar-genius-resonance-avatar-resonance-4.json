@@ -1,0 +1,21 @@
+{
+  "name": "Avatar Resonance (●●●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "vwumqb5wiX1oPaKg",
+  "system": {
+    "description": "<p>●●●● Avatar Resonance: Same as above, but +2.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 4,
+    "macroid": ""
+  },
+  "_id": "TSLfrPvL00scGJEu",
+  "_key": "!items!TSLfrPvL00scGJEu",
+  "sort": 200000
+}

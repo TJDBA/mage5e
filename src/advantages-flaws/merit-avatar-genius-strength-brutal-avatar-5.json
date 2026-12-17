@@ -1,0 +1,21 @@
+{
+  "name": "Brutal Avatar (●●●●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "vubtGJPzfKzZsNqR",
+  "system": {
+    "description": "<p>●●●●●\tBrutal Avatar: +1 to your Spellcasting rolls. All rolls to counterspell your magic gain 2 dice provided they are capable of counterspelling.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 5,
+    "macroid": ""
+  },
+  "_id": "ybOyaWSUAhYX6Nf3",
+  "_key": "!items!ybOyaWSUAhYX6Nf3",
+  "sort": 100000
+}

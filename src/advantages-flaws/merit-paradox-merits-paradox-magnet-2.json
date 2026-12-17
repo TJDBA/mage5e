@@ -1,0 +1,21 @@
+{
+  "name": "Paradox Magnet (●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "VfDv7OHo0plfbrKR",
+  "system": {
+    "description": "<p>●●\tParadox Magnet: Whenever someone gains Paradox nearby you may spend a number of Willpower points to gain that many Paradox instead of the target. You may use this a maximum of once per story.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 2,
+    "macroid": ""
+  },
+  "_id": "21rbEmvL3Oj9oGMQ",
+  "_key": "!items!21rbEmvL3Oj9oGMQ",
+  "sort": 100000
+}

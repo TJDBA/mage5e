@@ -1,0 +1,18 @@
+{
+  "name": "Enchant Patterns",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-prime.webp",
+  "folder": "VEyqF2jAh5dzFikv",
+  "system": {
+    "description": "<p>Allows a mage to tap into an object's quintessence, allowing it to interact with spirits and affect other objects enchanted with prime.</p>",
+    "level": 2,
+    "sphere": "prime",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "shcz0bTH3QzT34Yc",
+  "_key": "!items!shcz0bTH3QzT34Yc"
+}

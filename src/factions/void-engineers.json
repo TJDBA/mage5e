@@ -1,0 +1,13 @@
+{
+  "name": "Void Engineers",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-void-engineers.svg",
+  "system": {
+    "description": "<p>The Technocracy's explorers of the deep – outer space, the Deep Umbra and the dimensions beyond.</p><p><strong>Affiliation:</strong> Technocracy<br><strong>Affinity Spheres:</strong> Dimensional Science, Correspondence, or Forces</p>",
+    "focus": "<p>The frontier must be mapped and made safe. Void Engineers work through Dimensional Science, spacecraft and exploratory technology, charting the void and defending reality's edges from what lurks beyond.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": ""
+    }
+  }
+}

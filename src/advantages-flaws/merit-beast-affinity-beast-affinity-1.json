@@ -1,0 +1,21 @@
+{
+  "name": "Beast Affinity (●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "iel6yIFjhpHxvzCB",
+  "system": {
+    "description": "<p>Animals are unusually drawn to you, although you can’t speak to them you can communicate on a limited level based on body language and tone.</p><p>●\tBeast Affinity: One specifictype of animal is affected (i.e.Crows).</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 1,
+    "macroid": ""
+  },
+  "_id": "Q58AfBT1N1OFmHBh",
+  "_key": "!items!Q58AfBT1N1OFmHBh",
+  "sort": 100000
+}

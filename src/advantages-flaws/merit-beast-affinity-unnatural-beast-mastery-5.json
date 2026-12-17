@@ -1,0 +1,21 @@
+{
+  "name": "Unnatural Beast Mastery (●●●●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "iel6yIFjhpHxvzCB",
+  "system": {
+    "description": "<p>Animals are unusually drawn to you, although you can’t speak to them you can communicate on a limited level based on body language and tone.</p><p>●●●●●\tUnnatural Beast Mastery: Even supernatural animals are affected by your aura, although it only covers non-sapient creatures.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 5,
+    "macroid": ""
+  },
+  "_id": "khQecsRuoey7X8eb",
+  "_key": "!items!khQecsRuoey7X8eb",
+  "sort": 400000
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Rend/Seal Gauntlet",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "5LnIqpqHl7XVjYUg",
+  "system": {
+    "description": "<p>You can make rifts into and out of the Gauntlet or collapse them.</p>",
+    "level": 4,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "2VVSmqTUz7D1gIX0",
+  "_key": "!items!2VVSmqTUz7D1gIX0"
+}

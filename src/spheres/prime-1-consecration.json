@@ -1,0 +1,18 @@
+{
+  "name": "Consecration",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-prime.webp",
+  "folder": "87owJT1Xo742exOx",
+  "system": {
+    "description": "<p>Allows the mage to enchant an object with their own resonance making it shape change with them or always count as within immediate perception for them.</p>",
+    "level": 1,
+    "sphere": "prime",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "FskAr82XZdzKIx6O",
+  "_key": "!items!FskAr82XZdzKIx6O"
+}

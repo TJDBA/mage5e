@@ -1,0 +1,18 @@
+{
+  "name": "Stop Time",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-time.webp",
+  "folder": "91EsIyjXtfUXpWkS",
+  "system": {
+    "description": "<p>Allows a mage to stop time in its tracks.</p>",
+    "level": 4,
+    "sphere": "time",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "83"
+    }
+  },
+  "_id": "uvw5BQrNwgz0QQ4p",
+  "_key": "!items!uvw5BQrNwgz0QQ4p"
+}

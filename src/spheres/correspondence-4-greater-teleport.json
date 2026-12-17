@@ -1,0 +1,18 @@
+{
+  "name": "Greater Teleport",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-correspondence.webp",
+  "folder": "ivkHL4kGRYSNatzo",
+  "system": {
+    "description": "<p>You can now teleport yourself, other people, large vehicles and huge loads through space – similarly to Teleport. You can teleport up to a few thousand miles.</p>",
+    "level": 4,
+    "sphere": "correspondence",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "76"
+    }
+  },
+  "_id": "mf8cPcJLSTbplzh1",
+  "_key": "!items!mf8cPcJLSTbplzh1"
+}

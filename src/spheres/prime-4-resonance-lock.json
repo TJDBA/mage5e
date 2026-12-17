@@ -1,0 +1,18 @@
+{
+  "name": "Resonance Lock",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-prime.webp",
+  "folder": "NatLbLE5fVAYWxOQ",
+  "system": {
+    "description": "<p>Allows the mage to see the unique resonance of each and every pattern and differentiate between them and the imprints they leave.</p>",
+    "level": 4,
+    "sphere": "prime",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "RJq3DjDCd2ZbyAQp",
+  "_key": "!items!RJq3DjDCd2ZbyAQp"
+}

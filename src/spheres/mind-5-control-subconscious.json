@@ -1,0 +1,18 @@
+{
+  "name": "Control Subconscious",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-mind.webp",
+  "folder": "315aUWZwk3VBxoii",
+  "system": {
+    "description": "<p>The mage can rewrite the person's psyche, beliefs, personality as well as rewriting existing memories or removing them.</p>",
+    "level": 5,
+    "sphere": "mind",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "81"
+    }
+  },
+  "_id": "RYbgoFDBEmx60cUb",
+  "_key": "!items!RYbgoFDBEmx60cUb"
+}

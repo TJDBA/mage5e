@@ -1,0 +1,18 @@
+{
+  "name": "Co-Locate Space",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-correspondence.webp",
+  "folder": "bwOgXm5HCd21lCt1",
+  "system": {
+    "description": "<p>The mage can now merge chunks of space together allowing buildings be in multiple places at once or overlaying one city upon another. This creates all sorts of issues.</p>",
+    "level": 5,
+    "sphere": "correspondence",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "76"
+    }
+  },
+  "_id": "Dih3aduwEzpgy4Ir",
+  "_key": "!items!Dih3aduwEzpgy4Ir"
+}

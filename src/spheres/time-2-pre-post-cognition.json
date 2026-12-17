@@ -1,0 +1,18 @@
+{
+  "name": "Pre/Post-Cognition",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-time.webp",
+  "folder": "EgOZIJ7qcXIkOcCA",
+  "system": {
+    "description": "<p>Allows you to see backwards and forwards in time. The impressions are hazy, not entirely accurate, and bound by the limitations of the time and place (what a bystander could perceive under the circumstances).</p>",
+    "level": 2,
+    "sphere": "time",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "83"
+    }
+  },
+  "_id": "cBJ0hUTKDZ3p0iVY",
+  "_key": "!items!cBJ0hUTKDZ3p0iVY"
+}

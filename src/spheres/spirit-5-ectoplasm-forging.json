@@ -1,0 +1,18 @@
+{
+  "name": "Ectoplasm Forging",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "IG8VItAjCifEDIYq",
+  "system": {
+    "description": "<p>The mage can summon and shape the material of the spirit realm as they see fit creating new realms or healing spirits.</p>",
+    "level": 5,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "FaWprPh3gshE8VYk",
+  "_key": "!items!FaWprPh3gshE8VYk"
+}

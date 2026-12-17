@@ -1,0 +1,18 @@
+{
+  "name": "Step Into the Gauntlet",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "vyqGuj0cAOWIiD4X",
+  "system": {
+    "description": "<p>You can step from one side of the Gauntlet to the Gauntlet or back.</p>",
+    "level": 3,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "ySL1koaUD63cJDXQ",
+  "_key": "!items!ySL1koaUD63cJDXQ"
+}

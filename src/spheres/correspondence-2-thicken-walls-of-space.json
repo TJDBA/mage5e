@@ -1,0 +1,18 @@
+{
+  "name": "Thicken Walls of Space",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-correspondence.webp",
+  "folder": "uld7SKqDIV9FLBwk",
+  "system": {
+    "description": "<p>You may thicken the walls of space making it harder for space to be manipulated or cover space manipulations.</p>",
+    "level": 2,
+    "sphere": "correspondence",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "76"
+    }
+  },
+  "_id": "GiGVRrivXEGLBngS",
+  "_key": "!items!GiGVRrivXEGLBngS"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Psychic Anguish",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-mind.webp",
+  "folder": "aETPr1hfBv3NRPvV",
+  "system": {
+    "description": "<p>The mage can attack a person's mind and force them to experience emotions, thoughts, ideas and torment. This causes the target to take willpower damage.</p>",
+    "level": 3,
+    "sphere": "mind",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "81"
+    }
+  },
+  "_id": "36mdrgCzMNup1iWj",
+  "_key": "!items!36mdrgCzMNup1iWj"
+}

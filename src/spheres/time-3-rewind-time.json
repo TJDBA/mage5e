@@ -1,0 +1,18 @@
+{
+  "name": "Rewind Time",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-time.webp",
+  "folder": "6KcnMD9RF4855sA1",
+  "system": {
+    "description": "<p>Allows the mage to rewind time up to the duration of a scene.</p>",
+    "level": 3,
+    "sphere": "time",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "83"
+    }
+  },
+  "_id": "FQmp6wVw16woLjU4",
+  "_key": "!items!FQmp6wVw16woLjU4"
+}

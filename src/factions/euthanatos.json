@@ -1,0 +1,13 @@
+{
+  "name": "Euthanatos",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-euthanatos.webp",
+  "system": {
+    "description": "<p>Mages who understand death, fate and the turning of the Wheel, guiding patterns through their proper ends.</p><p><strong>Affiliation:</strong> Traditions<br><strong>Affinity Spheres:</strong> Entropy; Life or Spirit</p>",
+    "focus": "<p>Death and rebirth are part of a sacred cycle. The Euthanatos read fate and entropy, and act – sometimes lethally – to keep the Wheel turning, drawing on ritual, meditation and a deep study of endings.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "31"
+    }
+  }
+}

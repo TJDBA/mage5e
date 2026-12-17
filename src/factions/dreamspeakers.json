@@ -1,0 +1,13 @@
+{
+  "name": "Dreamspeakers",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-dreamspeakers.webp",
+  "system": {
+    "description": "<p>Shamans and spirit-talkers who walk between the material world and the spirit realms.</p><p><strong>Affiliation:</strong> Traditions<br><strong>Affinity Spheres:</strong> Spirit; Forces, Life, or Matter</p>",
+    "focus": "<p>Magick is a partnership with spirits and the living world. Through ritual, trance, offerings and respect for the Umbra, Dreamspeakers broker pacts with spirits and tend the balance between the seen and unseen.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "29"
+    }
+  }
+}

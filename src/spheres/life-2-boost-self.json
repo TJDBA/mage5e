@@ -1,0 +1,18 @@
+{
+  "name": "Boost Self",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "hORgRhrFAPznoZsy",
+  "system": {
+    "description": "<p>You may alter your physique adding or subtracting up to 1 dot of any physical attributes.</p>",
+    "level": 2,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "jDSJqWm4G7L7NAWD",
+  "_key": "!items!jDSJqWm4G7L7NAWD"
+}

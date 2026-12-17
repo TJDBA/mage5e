@@ -1,0 +1,18 @@
+{
+  "name": "Spirit Sense",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "I4RlJMHVbAGrcYPq",
+  "system": {
+    "description": "<p>You can peek into the other side of the Gauntlet.</p>",
+    "level": 1,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "8ofejbeCNOCPypP5",
+  "_key": "!items!8ofejbeCNOCPypP5"
+}

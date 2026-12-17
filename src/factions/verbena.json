@@ -1,0 +1,13 @@
+{
+  "name": "Verbena",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-verbena.webp",
+  "system": {
+    "description": "<p>Keepers of the ancient crafts and wisdom of witches and warlocks, druids, shamans and priests of the Old Gods. Organised into covens tied to the turning seasons.</p><p><strong>Affiliation:</strong> Traditions<br><strong>Affinity Spheres:</strong> Life; Forces</p>",
+    "focus": "<p>Magick springs from blood, life and the living world – the power of the body, the seasons and the Old Gods. Verbena work through ordeal, sacrifice, herbcraft and the rites of the wheel of the year.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "37"
+    }
+  }
+}

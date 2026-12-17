@@ -1,0 +1,21 @@
+{
+  "name": "Branch Sect (Specific Sect) (●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "sLGhhxjh1Y2hwB4m",
+  "system": {
+    "description": "<p>●\tBranch Sect (Specific Sect): This individual’s sect is incredibly similar to a specific sect with whom they are currently considered as ‘Different’. Treat them as part of that sect for the purposes of multi-casting penalties. Cannot be bought by nonDisparate sects.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 1,
+    "macroid": ""
+  },
+  "_id": "zSX3ZEvjizFzO74A",
+  "_key": "!items!zSX3ZEvjizFzO74A",
+  "sort": 100000
+}

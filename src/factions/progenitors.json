@@ -1,0 +1,13 @@
+{
+  "name": "Progenitors",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-progenitors.svg",
+  "system": {
+    "description": "<p>The Technocracy's masters of life science – medicine, genetics and biotechnology.</p><p><strong>Affiliation:</strong> Technocracy<br><strong>Affinity Spheres:</strong> Life or Prime</p>",
+    "focus": "<p>Life itself can be engineered toward perfection. Progenitors work through medicine, genetics, pharmacology and cloning, curing, enhancing and designing living Patterns with the tools of enlightened biology.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": ""
+    }
+  }
+}

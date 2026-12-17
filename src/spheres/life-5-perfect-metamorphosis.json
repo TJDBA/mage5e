@@ -1,0 +1,18 @@
+{
+  "name": "Perfect Metamorphosis",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "oDlGOCQL5RcFnq9e",
+  "system": {
+    "description": "<p>The mage can alter their own Pattern according to their wishes. They may assume any form they wish, free themselves from corporeal needs like hunger and become immune to all known diseases.</p>",
+    "level": 5,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "JfUYdZy1C7sqkbCc",
+  "_key": "!items!JfUYdZy1C7sqkbCc"
+}

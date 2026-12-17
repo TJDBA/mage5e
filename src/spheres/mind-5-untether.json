@@ -1,0 +1,18 @@
+{
+  "name": "Untether",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-mind.webp",
+  "folder": "315aUWZwk3VBxoii",
+  "system": {
+    "description": "<p>You can now untether your mind from your body allowing limitless projection.</p>",
+    "level": 5,
+    "sphere": "mind",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "81"
+    }
+  },
+  "_id": "hTc1cElfMFxC9r1Y",
+  "_key": "!items!hTc1cElfMFxC9r1Y"
+}

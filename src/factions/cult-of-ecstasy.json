@@ -1,0 +1,13 @@
+{
+  "name": "Cult of Ecstasy",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-cult-of-ecstasy.webp",
+  "system": {
+    "description": "<p>Seers who transcend boundaries and limitations through sacred experience.</p><p><strong>Affiliation:</strong> Traditions<br><strong>Affinity Spheres:</strong> Time; Life, or Mind</p>",
+    "focus": "<p>Enlightenment comes through intense sensation and altered states that break ordinary limits – music, dance, movement, drugs, sex and raw experience. The Ecstatics ride these peaks to perceive truths hidden from sober minds.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "27"
+    }
+  }
+}

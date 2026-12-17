@@ -1,0 +1,21 @@
+{
+  "name": "Feel The Burn (●●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "VfDv7OHo0plfbrKR",
+  "system": {
+    "description": "<p>●●●\tFeel The Burn: Whenever someone suffers Burn nearby you may spend a number of Willpower points to take that much Burn instead of the target. You may use this a maximum of once per story.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 3,
+    "macroid": ""
+  },
+  "_id": "pDMGTachDp4t6C6V",
+  "_key": "!items!pDMGTachDp4t6C6V",
+  "sort": 300000
+}

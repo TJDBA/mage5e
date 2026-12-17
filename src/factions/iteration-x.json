@@ -1,0 +1,13 @@
+{
+  "name": "Iteration X",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-iteration-x.svg",
+  "system": {
+    "description": "<p>The Technocracy's engineers of the machine – cybernetics, robotics and precision mechanism.</p><p><strong>Affiliation:</strong> Technocracy<br><strong>Affinity Spheres:</strong> Forces, Matter, or Time</p>",
+    "focus": "<p>Reality is a machine to be measured, improved and perfected. Iterators work through hard technology – cybernetics, robotics, computation and industrial process – trusting what can be built, tested and repeated.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": ""
+    }
+  }
+}

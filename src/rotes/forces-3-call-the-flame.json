@@ -1,0 +1,18 @@
+{
+  "name": "Call the Flame",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-forces.webp",
+  "folder": "FSBmwKN2xuDc9IyA",
+  "system": {
+    "description": "<p>The mage gathers and ignites ambient energy into controllable fire, kindling a flame, hurling a bolt of heat, or flashing an object alight. Forces 2 lets the caster perceive and steer existing energy; rank 3 creates and projects it outright. Coincidental casting looks for a spark, a pilot light, or a plausible ignition source.</p><p><strong>Dice Pool:</strong> Forces + Science (+1 die as a rote)</p><p><em>Adapted to M5 from M20 Forces 3; mechanics paraphrased.</em></p>",
+    "level": 3,
+    "sphere": "forces",
+    "isRote": true,
+    "source": {
+      "book": "M5 (adapted from M20)",
+      "page": ""
+    }
+  },
+  "_id": "wLRTsLgGDYUvMrR7",
+  "_key": "!items!wLRTsLgGDYUvMrR7"
+}

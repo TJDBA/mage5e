@@ -1,0 +1,21 @@
+{
+  "name": "My City (●●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "Q31Y6VR6GwqfnrHn",
+  "system": {
+    "description": "<p>●●●\tMy City: Cab drivers come to you for directions. In your domain (up to the size of a major city) you gain an automatic success in addition to your roll anytime you roll for a test related to local knowledge.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 3,
+    "macroid": ""
+  },
+  "_id": "JXIDG9WwT36G5j5X",
+  "_key": "!items!JXIDG9WwT36G5j5X",
+  "sort": 200000
+}

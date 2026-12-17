@@ -1,0 +1,18 @@
+{
+  "name": "Essence Sense",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "gKV9KgjGpsaNz4xZ",
+  "system": {
+    "description": "<p>You can sense powerful emotions associated with objects.</p>",
+    "level": 2,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "glFANbMUfGGTTkBx",
+  "_key": "!items!glFANbMUfGGTTkBx"
+}

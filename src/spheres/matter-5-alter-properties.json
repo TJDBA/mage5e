@@ -1,0 +1,18 @@
+{
+  "name": "Alter Properties",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-matter.webp",
+  "folder": "PF08gBq9RA5W4DQB",
+  "system": {
+    "description": "<p>By bending the limits of what materials are capable of you can make materials only possible by magic and beyond the scope of modern science. Incredibly atom perfect polymers and alloys without a single flaw and materials hardened by interwoven layers of elements of different states and structures.</p>",
+    "level": 5,
+    "sphere": "matter",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "80"
+    }
+  },
+  "_id": "InA55YcIRpRenMbt",
+  "_key": "!items!InA55YcIRpRenMbt"
+}

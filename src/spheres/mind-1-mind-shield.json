@@ -1,0 +1,18 @@
+{
+  "name": "Mind Shield",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-mind.webp",
+  "folder": "7JZUJH0iiGqdihnH",
+  "system": {
+    "description": "<p>You can bolster your defenses against mental attacks or manipulation.</p>",
+    "level": 1,
+    "sphere": "mind",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "81"
+    }
+  },
+  "_id": "rbwYkLLpwqkeQAsn",
+  "_key": "!items!rbwYkLLpwqkeQAsn"
+}

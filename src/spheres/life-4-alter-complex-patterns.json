@@ -1,0 +1,18 @@
+{
+  "name": "Alter Complex Patterns",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "NiwdodXUqu6xiNqp",
+  "system": {
+    "description": "<p>The mage can alter complex Life Patterns of vertebrates, possibly inflicting serious damages or enhancing their natural capabilities.</p>",
+    "level": 4,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "UOPHlroMZyJ1m9YS",
+  "_key": "!items!UOPHlroMZyJ1m9YS"
+}

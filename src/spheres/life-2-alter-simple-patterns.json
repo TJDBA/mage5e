@@ -1,0 +1,18 @@
+{
+  "name": "Alter Simple Patterns",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "hORgRhrFAPznoZsy",
+  "system": {
+    "description": "<p>The mage can influence simple life forms, like fungi, invertebrates, or plants.</p>",
+    "level": 2,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "9wMiYyMaqT28zvrU",
+  "_key": "!items!9wMiYyMaqT28zvrU"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Transmute Minor Forces",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-forces.webp",
+  "folder": "HPbx8GoyzuCnWiFC",
+  "system": {
+    "description": "<p>The mage can manipulate Patterns of Forces, allowing them to convert forces into other types, or even shift their intensity radically.</p>",
+    "level": 3,
+    "sphere": "forces",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "78"
+    }
+  },
+  "_id": "mjYFCoqywtaEmeCI",
+  "_key": "!items!mjYFCoqywtaEmeCI"
+}

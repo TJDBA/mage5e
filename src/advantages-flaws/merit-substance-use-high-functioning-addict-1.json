@@ -1,0 +1,21 @@
+{
+  "name": "High-Functioning Addict (●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "rBE4PfUtmAAMorCT",
+  "system": {
+    "description": "<p>● High-Functioning Addict: You add one die to any one category of pool (specify when you choose which substance you use) when you use your drug.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 1,
+    "macroid": ""
+  },
+  "_id": "P8IvjMduj4diXf63",
+  "_key": "!items!P8IvjMduj4diXf63",
+  "sort": 100000
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Society of Ether",
+  "type": "mage5e.faction",
+  "img": "modules/mage5e/assets/factions/faction-society-of-ether.webp",
+  "system": {
+    "description": "<p>Visionary scientists who broke from the Technocracy, keeping outdated and romantic technologies as the heart of their paradigm. Also called Etherites or the Sons of Ether.</p><p><strong>Affiliation:</strong> Traditions<br><strong>Affinity Spheres:</strong> Matter; Forces or Prime</p>",
+    "focus": "<p>Science! – but imaginative, showy and gracefully futuristic, Science that can be seen, held and demonstrated. Etherites favour esoteric alchemy, craftwork, cybernetics, hypertech, reality hacking and weird science.</p>",
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "35"
+    }
+  }
+}

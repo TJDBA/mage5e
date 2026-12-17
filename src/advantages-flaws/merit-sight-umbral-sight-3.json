@@ -1,0 +1,21 @@
+{
+  "name": "Umbral Sight (●●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "jE9pFuOdMcTG8H1D",
+  "system": {
+    "description": "<p>●●●\tUmbral Sight: You instinctively recognize spirits from the Umbral, you gain an additional 3 to your dice pool when rolling to recognize spirits from the Umbra and you may make awareness tests to pierce their veils and deceit even when you would normally require the Spirit sphere to do so.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 3,
+    "macroid": ""
+  },
+  "_id": "WDR8mrA1CPTB5u19",
+  "_key": "!items!WDR8mrA1CPTB5u19",
+  "sort": 100000
+}

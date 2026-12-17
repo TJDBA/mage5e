@@ -1,0 +1,18 @@
+{
+  "name": "Quintessential Permanence",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-prime.webp",
+  "folder": "8bCb1gVr2selpipE",
+  "system": {
+    "description": "<p>Make enchantments permanent.</p>",
+    "level": 5,
+    "sphere": "prime",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "Z4dkDQlGf8ZDZub4",
+  "_key": "!items!Z4dkDQlGf8ZDZub4"
+}

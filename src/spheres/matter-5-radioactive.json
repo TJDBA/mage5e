@@ -1,0 +1,18 @@
+{
+  "name": "Radioactive",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-matter.webp",
+  "folder": "PF08gBq9RA5W4DQB",
+  "system": {
+    "description": "<p>At matter 5 you can also control and transmute radioactive substances.</p>",
+    "level": 5,
+    "sphere": "matter",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "80"
+    }
+  },
+  "_id": "HVAa4rZzst6Gol4j",
+  "_key": "!items!HVAa4rZzst6Gol4j"
+}

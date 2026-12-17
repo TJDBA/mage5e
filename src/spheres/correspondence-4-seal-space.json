@@ -1,0 +1,18 @@
+{
+  "name": "Seal Space",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-correspondence.webp",
+  "folder": "ivkHL4kGRYSNatzo",
+  "system": {
+    "description": "<p>Create small pockets of space divorced from normal space. These eventually merge back but can be used with auxiliary spheres to seal patterns into their own realms.</p>",
+    "level": 4,
+    "sphere": "correspondence",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "76"
+    }
+  },
+  "_id": "FrFcRLzrRZJugF7u",
+  "_key": "!items!FrFcRLzrRZJugF7u"
+}

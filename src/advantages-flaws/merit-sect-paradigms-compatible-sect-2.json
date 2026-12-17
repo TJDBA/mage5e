@@ -1,0 +1,21 @@
+{
+  "name": "Compatible Sect (●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "sLGhhxjh1Y2hwB4m",
+  "system": {
+    "description": "<p>●●\tCompatible Sect: This individual’s sect is compatible in its methods with a certain faction outside of its own. Treat them as ‘Different’ instead of ‘Radically Different’ with the selected sect faction. Cannot be bought by non-Disparate sects.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 2,
+    "macroid": ""
+  },
+  "_id": "gxOQ93oazYURrf3S",
+  "_key": "!items!gxOQ93oazYURrf3S",
+  "sort": 200000
+}

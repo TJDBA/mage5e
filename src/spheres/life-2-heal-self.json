@@ -1,0 +1,18 @@
+{
+  "name": "Heal Self",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "hORgRhrFAPznoZsy",
+  "system": {
+    "description": "<p>The mage can fix damage to their Pattern.</p>",
+    "level": 2,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "dBB00HYNF2VWGQNH",
+  "_key": "!items!dBB00HYNF2VWGQNH"
+}

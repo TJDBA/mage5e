@@ -1,0 +1,18 @@
+{
+  "name": "Perceive Forces",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-forces.webp",
+  "folder": "kQDMpEm2Asi5bNlx",
+  "system": {
+    "description": "<p>The mage becomes privy to Forces patterns around them, transcending the limits of human sensory organs.</p>",
+    "level": 1,
+    "sphere": "forces",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "78"
+    }
+  },
+  "_id": "OiaEymDdV9BUATYC",
+  "_key": "!items!OiaEymDdV9BUATYC"
+}

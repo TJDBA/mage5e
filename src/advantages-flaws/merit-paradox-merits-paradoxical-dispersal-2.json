@@ -1,0 +1,21 @@
+{
+  "name": "Paradoxical Dispersal (●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "VfDv7OHo0plfbrKR",
+  "system": {
+    "description": "<p>●●\tParadoxical Dispersal: Whenever you lose Paradox without Backlashing you lose an extra point of paradox for each 10 rolled.</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 2,
+    "macroid": ""
+  },
+  "_id": "CqEBv93KEPf8obrs",
+  "_key": "!items!CqEBv93KEPf8obrs",
+  "sort": 200000
+}

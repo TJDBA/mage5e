@@ -1,0 +1,18 @@
+{
+  "name": "Time Travel",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-time.webp",
+  "folder": "3R7yBRVisLUEJhba",
+  "system": {
+    "description": "<p>The mage can travel in time.</p>",
+    "level": 5,
+    "sphere": "time",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "83"
+    }
+  },
+  "_id": "UM97NWM2gLCWy6rq",
+  "_key": "!items!UM97NWM2gLCWy6rq"
+}

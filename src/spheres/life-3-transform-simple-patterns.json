@@ -1,0 +1,18 @@
+{
+  "name": "Transform Simple Patterns",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "aziirIO5JBbhNpR3",
+  "system": {
+    "description": "<p>The mage can transform simple life forms into others, transforming i.e. a snail into a turnip.</p>",
+    "level": 3,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "vADH8sCteqrc2Tf0",
+  "_key": "!items!vADH8sCteqrc2Tf0"
+}

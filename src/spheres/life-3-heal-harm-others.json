@@ -1,0 +1,18 @@
+{
+  "name": "Heal/Harm Others",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-life.webp",
+  "folder": "aziirIO5JBbhNpR3",
+  "system": {
+    "description": "<p>The mage can fix/inflict damage in other Life Patterns.</p>",
+    "level": 3,
+    "sphere": "life",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "79"
+    }
+  },
+  "_id": "tQ3tJJbVES8Z9vx4",
+  "_key": "!items!tQ3tJJbVES8Z9vx4"
+}

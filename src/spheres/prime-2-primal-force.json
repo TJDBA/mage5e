@@ -1,0 +1,18 @@
+{
+  "name": "Primal Force",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-prime.webp",
+  "folder": "VEyqF2jAh5dzFikv",
+  "system": {
+    "description": "<p>Allows disruption of patterns to cause damage on a primal level to the target.</p>",
+    "level": 2,
+    "sphere": "prime",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "3DGUSZNglBUMdKpb",
+  "_key": "!items!3DGUSZNglBUMdKpb"
+}

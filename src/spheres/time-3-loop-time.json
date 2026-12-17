@@ -1,0 +1,18 @@
+{
+  "name": "Loop Time",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-time.webp",
+  "folder": "6KcnMD9RF4855sA1",
+  "system": {
+    "description": "<p>Allows the mage to create short loops of time that repeat.</p>",
+    "level": 3,
+    "sphere": "time",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "83"
+    }
+  },
+  "_id": "RLanxUmA6LFgTa7I",
+  "_key": "!items!RLanxUmA6LFgTa7I"
+}

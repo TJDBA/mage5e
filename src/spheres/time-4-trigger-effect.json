@@ -1,0 +1,18 @@
+{
+  "name": "Trigger Effect",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-time.webp",
+  "folder": "91EsIyjXtfUXpWkS",
+  "system": {
+    "description": "<p>Allows the mage to generate a paused spell that can be triggered based on an input under the purview of a sphere.</p>",
+    "level": 4,
+    "sphere": "time",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "83"
+    }
+  },
+  "_id": "lmjnjnTmZKkPEEKJ",
+  "_key": "!items!lmjnjnTmZKkPEEKJ"
+}

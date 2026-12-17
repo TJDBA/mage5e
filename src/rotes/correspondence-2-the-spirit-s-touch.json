@@ -1,0 +1,18 @@
+{
+  "name": "The Spirit’s Touch",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-correspondence.webp",
+  "folder": "RvNN3EiTdjfgFnQa",
+  "system": {
+    "description": "<p>The mage perceives and senses locations at a distance, viewing a remote space as though standing there. By attuning to a known or sympathetically linked place, the caster opens a sensory window to observe events happening elsewhere. Higher successes extend range and clarity of the remote viewing.</p><p><strong>Dice Pool:</strong> Correspondence + Awareness (+1 die as a rote)</p><p><em>Adapted to M5 from M20 Correspondence sense effects; mechanics paraphrased.</em></p>",
+    "level": 2,
+    "sphere": "correspondence",
+    "isRote": true,
+    "source": {
+      "book": "M5 (adapted from M20)",
+      "page": ""
+    }
+  },
+  "_id": "Ad3B4KWzriq8UNAm",
+  "_key": "!items!Ad3B4KWzriq8UNAm"
+}

@@ -23,6 +23,75 @@
   "esmodules": ["scripts/main.js"],
   "styles": ["styles/mage5e.css"],
   "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "packs": [
+    {
+      "name": "spheres",
+      "label": "Spheres",
+      "path": "packs/spheres",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "factions",
+      "label": "Factions",
+      "path": "packs/factions",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rotes",
+      "label": "Rotes",
+      "path": "packs/rotes",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "advantages-flaws",
+      "label": "Advantages & Flaws",
+      "path": "packs/advantages-flaws",
+      "type": "Item",
+      "system": "wod5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Mage the Ascension",
+      "sorting": "m",
+      "packs": [
+        "spheres",
+        "rotes",
+        "advantages-flaws",
+        "factions",
+        "macros"
+      ]
+    }
+  ],
   "documentTypes": {
     "Actor": {
       "mage": {

@@ -1,0 +1,18 @@
+{
+  "name": "Time Sense",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-time.webp",
+  "folder": "X3FIF6JEGVrbdGuU",
+  "system": {
+    "description": "<p>You always know what time it is exactly and are aware of distortions of local time.</p>",
+    "level": 1,
+    "sphere": "time",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "83"
+    }
+  },
+  "_id": "ZwKiYatLK0J3MFx6",
+  "_key": "!items!ZwKiYatLK0J3MFx6"
+}

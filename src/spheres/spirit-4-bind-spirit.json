@@ -1,0 +1,18 @@
+{
+  "name": "Bind Spirit",
+  "type": "mage5e.rote",
+  "img": "modules/mage5e/assets/spheres/sphere-spirit.webp",
+  "folder": "5LnIqpqHl7XVjYUg",
+  "system": {
+    "description": "<p>You can summon and compel spirits.</p>",
+    "level": 4,
+    "sphere": "spirit",
+    "isRote": false,
+    "source": {
+      "book": "M5 Mage the Ascension",
+      "page": "82"
+    }
+  },
+  "_id": "DmREGFhuigEF1BgR",
+  "_key": "!items!DmREGFhuigEF1BgR"
+}

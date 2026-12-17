@@ -19,3 +19,14 @@ This module uses the homebrew rules at https://www.v5homebrew.com/wiki/Mage_the_
 ## Legal
 
 Mage: the Ascension and World of Darkness are trademarks of Paradox Interactive. This is an unofficial fan project.
+
+## Building packs
+
+The compendium packs are compiled from the JSON in `src/<pack>/` into `packs/` (LevelDB). The built `packs/` folder is committed so the GitHub zip installs with packs.
+
+```
+npm install
+npm run build
+```
+
+Close Foundry first, or the build cannot open the pack files.

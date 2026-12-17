@@ -1,0 +1,21 @@
+{
+  "name": "Beast Kinship (●●)",
+  "type": "feature",
+  "img": "icons/svg/book.svg",
+  "folder": "iel6yIFjhpHxvzCB",
+  "system": {
+    "description": "<p>Animals are unusually drawn to you, although you can’t speak to them you can communicate on a limited level based on body language and tone.</p><p>●●\tBeast Kinship: One specificgroup of animals is affected (i.e. Birds).</p>",
+    "featuretype": "merit",
+    "bonuses": [],
+    "uses": {
+      "max": 0,
+      "current": 0,
+      "enabled": false
+    },
+    "points": 2,
+    "macroid": ""
+  },
+  "_id": "JNs99RFW1lYJ929j",
+  "_key": "!items!JNs99RFW1lYJ929j",
+  "sort": 200000
+}
