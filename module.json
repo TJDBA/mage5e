@@ -2,7 +2,7 @@
   "id": "mage5e",
   "title": "Mage: the Ascension 5e (WoD5E)",
   "description": "Adds Mage: the Ascension 5th Edition actors, Rotes and Factions to the World of Darkness 5e (WoD5E) system, without changing the system.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.369"
