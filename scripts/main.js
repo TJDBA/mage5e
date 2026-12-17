@@ -1,25 +1,24 @@
 import { MageActorModel, FactionItemModel, RoteItemModel } from './models.js'
 import { MageActorSheet, Mage5eItemSheet } from './sheets.js'
 import { registerMageDice, setupMageDiceHooks } from './dice.js'
+import { setupSpellRollHooks } from './spell-roll.js'
 
 const MODULE_ID = 'mage5e'
 const ACTOR_TYPE = `${MODULE_ID}.mage`
 
-// WoD5E sets system.gamesystem from the actor type and knows nothing about ours.
-// Wrap prepareDerivedData (async, not awaited by Foundry) to mark Mage actors as 'mage'.
+// WoD5E sets system.gamesystem from the actor type and does not know ours, so a Mage keeps
+// gamesystem 'mortal'. That is on purpose: skill and attribute rolls then use WoD5E's normal
+// Mortal dice and dialog, with no Paradox dice. Setting 'mage' would make WoD5E build a roll
+// whose dice do not match its system and fail. The spell roll (spell-roll.js) sets 'mage' itself.
+// Wrap prepareDerivedData (async, not awaited by Foundry) to keep Paradox at or above Permanent Paradox.
 function wrapPrepareDerivedData() {
   const proto = CONFIG.Actor.documentClass.prototype
   if (proto.prepareDerivedData.__mage5e) return
   const original = proto.prepareDerivedData
 
   const wrapped = async function (...args) {
-    // The original sets gamesystem synchronously before its first await
-    const pending = original.apply(this, args)
-    const isMage = this.type === ACTOR_TYPE
-    if (isMage) this.system.gamesystem = 'mage'
-    const result = await pending
-    if (isMage) {
-      this.system.gamesystem = 'mage'
+    const result = await original.apply(this, args)
+    if (this.type === ACTOR_TYPE) {
       // Paradox never sits below Permanent Paradox
       const paradox = this.system.paradox
       if (paradox) paradox.value = Math.max(paradox.value ?? 0, Math.min(paradox.permanent ?? 0, paradox.max ?? 5))
@@ -31,6 +30,7 @@ function wrapPrepareDerivedData() {
 }
 
 setupMageDiceHooks()
+setupSpellRollHooks()
 
 Hooks.once('init', async () => {
   if (game.system.id !== 'wod5e' || !globalThis.WOD5E) {
@@ -65,7 +65,8 @@ Hooks.once('init', async () => {
     `modules/${MODULE_ID}/templates/actors/mage-header.hbs`,
     `modules/${MODULE_ID}/templates/actors/parts/paradox.hbs`,
     `modules/${MODULE_ID}/templates/actors/parts/spheres.hbs`,
-    `modules/${MODULE_ID}/templates/actors/parts/arete.hbs`
+    `modules/${MODULE_ID}/templates/actors/parts/arete.hbs`,
+    `modules/${MODULE_ID}/templates/dialogs/spell-roll.hbs`
   ])
 
   console.log(`${MODULE_ID} | Registered ${ACTOR_TYPE}, ${itemTypes.join(', ')}`)

@@ -2,6 +2,7 @@
 import { MortalActorSheet } from '/systems/wod5e/system/actor/mortal-actor-sheet.js'
 import { TraitItemSheet } from '/systems/wod5e/system/item/core/trait-item-sheet.js'
 import { SPHERES } from './models.js'
+import { rollSpell } from './spell-roll.js'
 
 const PARADOX_MAX = 5
 
@@ -66,10 +67,14 @@ async function _onCreateRote(event, target) {
   }
 }
 
-// Placeholder until spell rolls exist (step 4)
-async function _onSphereRoll(event) {
+// Sphere or rote click: open the spell roll popup. A rote click also passes the rote item.
+async function _onSphereRoll(event, target) {
   event.preventDefault()
-  ui.notifications.info(game.i18n.localize('MAGE5E.RollsLater'))
+  if (!hasPermission(this)) return
+  const rote = target.dataset.rote ? this.actor.items.get(target.dataset.rote) : null
+  const sphere = rote?.system.sphere ?? target.dataset.sphere
+  if (!SPHERES.includes(sphere)) return
+  await rollSpell({ actor: this.actor, sphere, rote })
 }
 
 export class MageActorSheet extends MortalActorSheet {

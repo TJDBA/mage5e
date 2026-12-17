@@ -1,0 +1,76 @@
+<form class='dialog-contents mage5e-spell-roll'>
+  <div class='selectors-group'>
+    <div class='primary-selector'>
+      <div class='selector-title'>{{ sphereLabel }}</div>
+      <div class='selector-content'>
+        <input type='number' id='sphereValue' value='{{ sphereValue }}' disabled />
+      </div>
+    </div>
+    <div class='middle'>+</div>
+    <div class='primary-selector'>
+      <div class='selector-title'>{{localize 'WOD5E.SkillsList.Label'}}</div>
+      <div class='selector-content'>
+        <select id='skillSelect' name='skillSelect'>
+          <option value=''>{{localize 'WOD5E.None'}}</option>
+          {{#each skillOptions}}
+            <option value='{{ key }}' data-value='{{ value }}'>{{ label }} ({{ value }})</option>
+          {{/each}}
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class='form-group'>
+    <label for='rote'>{{localize 'MAGE5E.RoteBonus'}}</label>
+    <input id='rote' name='rote' type='checkbox' {{#if rote}}checked{{/if}} />
+  </div>
+
+  <div class='form-group'>
+    <label>{{localize 'MAGE5E.Quintessence'}} ({{localize 'MAGE5E.Available'}}: {{ quintessenceAvailable }})</label>
+    <div class='flexrow'>
+      <i class='fas fa-minus dialog-control dialog-minus' data-quintessence='minus'></i>
+      <input id='inputQuintessence' type='number' min='0' step='1' value='0' />
+      <i class='fas fa-plus dialog-control dialog-plus' data-quintessence='plus'></i>
+    </div>
+  </div>
+
+  <div class='form-group'>
+    <label>{{localize 'WOD5E.RollList.Difficulty'}}</label>
+    <input
+      id='inputDifficulty'
+      type='number'
+      min='0'
+      value='{{ difficulty }}'
+      style='max-width: 100%; text-align: left;'
+    />
+  </div>
+  <div class='form-group'>
+    <label>{{localize 'WOD5E.RollList.RollMode'}}</label>
+    <select name='rollMode' data-type='String'>
+      {{selectOptions rollModes selected=rollMode localize=true}}
+    </select>
+  </div>
+
+  <div class='dice-group-header flex-group-center'>
+    <label>{{localize 'MAGE5E.MageDice'}}</label>
+    <label>{{localize 'MAGE5E.ParadoxDice'}}</label>
+  </div>
+  <div class='base-dice-group flex-group-center'>
+    <div class='basic-dice'>
+      <div class='dice-input'>
+        <img width='50' height='50' src='modules/mage5e/assets/dice/dialog/mage-dice.png' />
+        <input id='outMageDice' type='number' value='0' readonly />
+      </div>
+    </div>
+    <div class='advanced-dice'>
+      <div class='dice-input'>
+        <img width='50' height='50' src='modules/mage5e/assets/dice/dialog/paradox-dice.png' />
+        <input id='outParadoxDice' type='number' value='0' readonly />
+      </div>
+    </div>
+  </div>
+  <div class='flex-group-center'>
+    {{localize 'MAGE5E.Pool'}}: <b id='outPool'>0</b>
+    ({{localize 'MAGE5E.Paradox'}} {{ paradox }})
+  </div>
+</form>

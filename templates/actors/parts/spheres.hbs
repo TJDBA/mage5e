@@ -22,7 +22,6 @@
               {{ sphere.label }}
             </a>
             <div class='item-controls'>
-              {{!-- Placeholder: spell rolls arrive in a later step --}}
               <a
                 class='rollable sphere-dice'
                 data-action='mageSphereRoll'
@@ -101,10 +100,10 @@
           <div class='flex-center'>
             <div class='flexrow'>
               <span class='item-name item-header'>
-                {{!-- Placeholder: spell rolls arrive in a later step --}}
                 <a
                   class='item-image rollable-item'
                   data-action='mageSphereRoll'
+                  data-rote='{{ selectedRote._id }}'
                   title="{{localize 'MAGE5E.RollSphere'}}"
                 >
                   <i class='fa-solid fa-dice-d10'></i>
