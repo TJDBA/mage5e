@@ -29,6 +29,43 @@ async function _onParadoxEmpty(event) {
   await this.actor.update({ 'system.paradox.value': permanent })
 }
 
+// Selecting a Sphere or rote only changes what the sheet shows, so it is kept on the sheet, not the actor
+async function _onSelectSphere(event, target) {
+  event.preventDefault()
+  this._selectedSphere = target.dataset.sphere
+  this._selectedRote = null
+  await this.render({ parts: ['spheres'] })
+}
+
+async function _onSelectRote(event, target) {
+  event.preventDefault()
+  const rote = this.actor.items.get(target.dataset.rote)
+  if (!rote) return
+  this._selectedSphere = rote.system.sphere
+  this._selectedRote = rote.id
+  await this.render({ parts: ['spheres'] })
+}
+
+async function _onCreateRote(event, target) {
+  event.preventDefault()
+  if (!hasPermission(this)) return
+  const sphere = target.dataset.sphere
+  if (!SPHERES.includes(sphere)) return
+  const sphereName = game.i18n.localize(`MAGE5E.SphereNames.${sphere}`)
+  const [rote] = await this.actor.createEmbeddedDocuments('Item', [
+    {
+      name: game.i18n.format('MAGE5E.NewRote', { sphere: sphereName }),
+      type: 'mage5e.rote',
+      system: { sphere }
+    }
+  ])
+  if (rote) {
+    this._selectedSphere = sphere
+    this._selectedRote = rote.id
+    await this.render({ parts: ['spheres'] })
+  }
+}
+
 // Placeholder until spell rolls exist (step 4)
 async function _onSphereRoll(event) {
   event.preventDefault()
@@ -41,7 +78,10 @@ export class MageActorSheet extends MortalActorSheet {
     actions: {
       mageParadoxChange: _onParadoxChange,
       mageParadoxEmpty: _onParadoxEmpty,
-      mageSphereRoll: _onSphereRoll
+      mageSphereRoll: _onSphereRoll,
+      mageSelectSphere: _onSelectSphere,
+      mageSelectRote: _onSelectRote,
+      mageCreateRote: _onCreateRote
     }
   }
 
@@ -141,13 +181,27 @@ export class MageActorSheet extends MortalActorSheet {
 
     if (partId === 'spheres') {
       context.tab = context.tabs.spheres
-      const rotes = this.actor.items.filter((item) => item.type === 'mage5e.rote')
+      const rotes = this.actor.items
+        .filter((item) => item.type === 'mage5e.rote')
+        .sort((a, b) => a.system.level - b.system.level || a.name.localeCompare(b.name))
+      const selectedRote = rotes.find((rote) => rote.id === this._selectedRote)
+      const selectedKey = selectedRote?.system.sphere ?? this._selectedSphere
       context.spheres = SPHERES.map((key) => ({
         key,
-        label: game.i18n.localize(`MAGE5E.Spheres.${key}`),
+        label: game.i18n.localize(`MAGE5E.SphereNames.${key}`),
         value: this.actor.system.spheres?.[key]?.value ?? 0,
-        rotes: rotes.filter((rote) => rote.system.sphere === key)
+        selected: key === selectedKey,
+        rotes: rotes
+          .filter((rote) => rote.system.sphere === key)
+          .map((rote) => ({ id: rote.id, name: rote.name, img: rote.img, selected: rote.id === selectedRote?.id }))
       }))
+      context.selectedSphere = context.spheres.find((sphere) => sphere.selected)
+      if (selectedRote) {
+        context.selectedRote = selectedRote
+        context.selectedRoteDescription = await foundry.applications.ux.TextEditor.implementation.enrichHTML(
+          selectedRote.system.description || ''
+        )
+      }
     } else if (partId === 'arete') {
       context.tab = context.tabs.arete
     }

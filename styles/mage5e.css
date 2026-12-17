@@ -30,12 +30,31 @@
   text-align: center;
 }
 
+/* Spheres tab: same layout as the Vampire Disciplines tab, with the five dots kept on one row */
 .application.sheet.actor.mage5e .mage-spheres .power-resource-dots {
   margin-left: auto;
+  flex-shrink: 0;
 }
 
-.application.sheet.actor.mage5e .mage-spheres .select-label {
-  flex: 1;
+.application.sheet.actor.mage5e .mage-spheres .resource-value {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.application.sheet.actor.mage5e .mage-spheres .powers-display-tree ul:before,
+.application.sheet.actor.mage5e .mage-spheres .powers-display-tree li:before {
+  background-color: #d4af37;
+}
+
+.application.sheet.actor.mage5e .mage-spheres .powers-display-tree .icon.selected {
+  background-color: #5b2a86;
+  border-color: #d4af37;
+}
+
+.application.sheet.actor.mage5e .mage-spheres .discipline-description {
+  margin-bottom: 5px;
 }
 
 .application.sheet.actor.mage5e .avatar-ratings,

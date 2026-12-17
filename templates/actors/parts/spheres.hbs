@@ -1,13 +1,26 @@
 <section class='tab {{ tab.cssClass }}' data-tab='{{ tab.id }}' data-group='{{ tab.group }}'>
-  <div class='item-list mage-spheres'>
-    <div class='flexrow flex-center'>
-      <div class='item-header'>{{localize 'MAGE5E.Spheres'}}</div>
-    </div>
-    <ul class='powers-display-tree category'>
-      {{#each spheres as |sphere|}}
-        <li class='sphere-row' data-sphere='{{ sphere.key }}'>
-          <span class='parent flexrow flex-center'>
-            <span class='select-label'>{{ sphere.label }}</span>
+  <div class='flexrow mage-spheres'>
+    <div class='item-list'>
+      <div class='flexrow flex-center'>
+        <div class='item-header'>{{localize 'MAGE5E.Spheres'}}</div>
+      </div>
+      <ul class='powers-display-tree category'>
+        {{#each spheres as |sphere|}}
+          <span class='parent flexrow'>
+            <div
+              class='
+                icon
+                category-select
+                {{#if sphere.selected}}
+                  selected
+                {{/if}}
+              '
+              data-action='mageSelectSphere'
+              data-sphere='{{ sphere.key }}'
+            ></div>
+            <a class='select-label' data-action='mageSelectSphere' data-sphere='{{ sphere.key }}'>
+              {{ sphere.label }}
+            </a>
             <div class='item-controls'>
               {{!-- Placeholder: spell rolls arrive in a later step --}}
               <a
@@ -36,27 +49,123 @@
               </div>
             </div>
           </span>
-          {{#if sphere.rotes.length}}
-            <ul>
-              {{#each sphere.rotes as |rote|}}
-                <li class='flexrow flex-center'>
-                  <a class='select-label' data-action='itemOpen' data-item-id='{{ rote.id }}'>{{ rote.name }}</a>
-                  <div class='item-controls'>
-                    <a
-                      class='item-control item-delete'
-                      data-action='itemDelete'
-                      data-item-id='{{ rote.id }}'
-                      title="{{localize 'WOD5E.Delete'}}"
-                    >
-                      <i class='fas fa-trash'></i>
-                    </a>
+          <ul>
+            {{#each sphere.rotes as |rote|}}
+              <li>
+                <span>
+                  <div
+                    class='
+                      icon
+                      power-select
+                      {{#if rote.selected}}
+                        selected
+                      {{/if}}
+                    '
+                    data-action='mageSelectRote'
+                    data-rote='{{ rote.id }}'
+                    style="background-image: url('{{ rote.img }}');"
+                  ></div>
+                  <a class='select-label' data-action='mageSelectRote' data-rote='{{ rote.id }}'>{{ rote.name }}</a>
+                </span>
+              </li>
+            {{/each}}
+          </ul>
+        {{/each}}
+      </ul>
+    </div>
+    <div class='powers-list item-list'>
+      {{#if selectedSphere}}
+        <div class='discipline category'>
+          <div class='flex-center item-header'>
+            <div class='item-name'>
+              {{ selectedSphere.label }}
+              <a
+                class='item-control item-create'
+                data-action='mageCreateRote'
+                title="{{localize 'MAGE5E.AddRote'}}"
+                data-sphere='{{ selectedSphere.key }}'
+              >
+                <i class='fas fa-plus'></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      {{else}}
+        <div class='discipline category flex-center'>
+          {{localize 'MAGE5E.NoSphereSelected'}}
+        </div>
+      {{/if}}
+
+      {{#if selectedRote}}
+        <div class='discipline category'>
+          <div class='flex-center'>
+            <div class='flexrow'>
+              <span class='item-name item-header'>
+                {{!-- Placeholder: spell rolls arrive in a later step --}}
+                <a
+                  class='item-image rollable-item'
+                  data-action='mageSphereRoll'
+                  title="{{localize 'MAGE5E.RollSphere'}}"
+                >
+                  <i class='fa-solid fa-dice-d10'></i>
+                </a>
+                {{ selectedRote.name }}
+              </span>
+              <div class='item-controls flex-group-right'>
+                <a
+                  class='item-control item-edit'
+                  data-action='itemOpen'
+                  title="{{localize 'WOD5E.Edit'}}"
+                  data-item-id='{{ selectedRote._id }}'
+                >
+                  <i class='fas fa-edit'></i>
+                </a>
+                <a
+                  class='item-control item-chat'
+                  data-action='itemChat'
+                  title="{{localize 'WOD5E.ItemsList.ShowToChat'}}"
+                  data-item-id='{{ selectedRote._id }}'
+                >
+                  <i class='fas fa-comment-alt'></i>
+                </a>
+                <a
+                  class='item-control item-delete'
+                  data-action='itemDelete'
+                  title="{{localize 'WOD5E.Delete'}}"
+                  data-item-id='{{ selectedRote._id }}'
+                >
+                  <i class='fas fa-trash'></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class='discipline-description'>
+            <div class='flex-center flexrow'>
+              <div class='flex-center'>
+                <div>
+                  <b>{{localize 'WOD5E.Level'}}: {{ selectedRote.system.level }}</b>
+                </div>
+              </div>
+              {{#ifgr selectedRote.system.cost 0}}
+                <div class='flex-center'>
+                  <div>
+                    <b>{{localize 'WOD5E.ItemsList.Cost'}}: {{ selectedRote.system.cost }}</b>
                   </div>
-                </li>
-              {{/each}}
-            </ul>
-          {{/if}}
-        </li>
-      {{/each}}
-    </ul>
+                </div>
+              {{/ifgr}}
+            </div>
+            {{#if selectedRoteDescription}}
+              <div class='power-description'>
+                {{{ selectedRoteDescription }}}
+              </div>
+            {{/if}}
+          </div>
+        </div>
+      {{else}}
+        <div class='discipline category flex-center'>
+          {{localize 'MAGE5E.NoRoteSelected'}}
+        </div>
+      {{/if}}
+    </div>
   </div>
 </section>
