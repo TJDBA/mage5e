@@ -1,0 +1,47 @@
+{
+  "id": "mage5e",
+  "title": "Mage: the Ascension 5e (WoD5E)",
+  "description": "Adds Mage: the Ascension 5th Edition actors, Rotes and Factions to the World of Darkness 5e (WoD5E) system, without changing the system.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.369"
+  },
+  "authors": [{ "name": "TJDBA", "url": "https://github.com/TJDBA" }],
+  "url": "https://github.com/TJDBA/mage5e",
+  "manifest": "https://raw.githubusercontent.com/TJDBA/mage5e/main/module.json",
+  "download": "https://github.com/TJDBA/mage5e/archive/refs/heads/main.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "wod5e",
+        "type": "system",
+        "compatibility": { "minimum": "5.3.29" }
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/mage5e.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "documentTypes": {
+    "Actor": {
+      "mage": {
+        "htmlFields": [
+          "description",
+          "notes",
+          "privatenotes",
+          "biography",
+          "appearance",
+          "equipment",
+          "bio.history",
+          "headers.touchstones",
+          "headers.tenets"
+        ]
+      }
+    },
+    "Item": {
+      "faction": { "htmlFields": ["description", "focus"] },
+      "rote": { "htmlFields": ["description"] }
+    }
+  }
+}

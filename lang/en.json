@@ -1,0 +1,14 @@
+{
+  "TYPES.Actor.mage5e.mage": "Mage",
+  "TYPES.Item.mage5e.faction": "Faction",
+  "TYPES.Item.mage5e.rote": "Rote",
+  "MAGE5E.Spheres.correspondence": "Correspondence",
+  "MAGE5E.Spheres.entropy": "Entropy",
+  "MAGE5E.Spheres.forces": "Forces",
+  "MAGE5E.Spheres.life": "Life",
+  "MAGE5E.Spheres.matter": "Matter",
+  "MAGE5E.Spheres.mind": "Mind",
+  "MAGE5E.Spheres.prime": "Prime",
+  "MAGE5E.Spheres.spirit": "Spirit",
+  "MAGE5E.Spheres.time": "Time"
+}
