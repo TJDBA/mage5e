@@ -51,9 +51,13 @@ export function spellLabels({ tens, paradoxTens, paradoxOnes, total, difficulty,
 /** Count tens and ones on the roll's Mage and Paradox dice, ignoring rerolled/discarded dice. */
 export function countDice(terms) {
   const live = (term) => (term.results ?? []).filter((r) => r.active !== false && !r.discarded)
-  const of = (letter) => terms.filter((t) => t.denomination === letter).flatMap(live)
-  const paradoxDice = of(PARADOX_DIE)
-  const mageDice = of(MAGE_DIE)
+  // Match by die letter, or by WoD5E's own die metadata (system 'mage', basic or advanced)
+  const of = (letter, type) =>
+    terms
+      .filter((t) => t.denomination === letter || (t.gameSystem === 'mage' && t.dieType === type))
+      .flatMap(live)
+  const paradoxDice = of(PARADOX_DIE, 'advanced')
+  const mageDice = of(MAGE_DIE, 'basic')
   const tens = (list) => list.filter((r) => r.result === 10).length
   return {
     tens: tens(paradoxDice) + tens(mageDice),
@@ -219,6 +223,7 @@ function addParadoxLabels(message, html) {
     const roll = message.rolls?.[0]
     if (!root?.querySelector || !roll?.terms) return
     const counts = countDice(roll.terms)
+    console.debug(` | spell label check`, message.id, counts)
     // Only Mage spell rolls: they carry Mage or Paradox dice
     if (!counts.diceFound) return
     const base = root.querySelector('.roll-result-label') ?? root.querySelector('.dice-result')
@@ -252,4 +257,21 @@ function addParadoxLabels(message, html) {
 /** Call once from main.js at module load. */
 export function setupSpellRollHooks() {
   Hooks.on('renderChatMessageHTML', addParadoxLabels)
+  // Backup: if a card reaches the page without the hook adding labels, add them when it appears
+  Hooks.once('ready', () => {
+    new MutationObserver((records) => {
+      for (const record of records) {
+        for (const node of record.addedNodes) {
+          if (!(node instanceof HTMLElement)) continue
+          const cards = node.matches('.chat-message[data-message-id]')
+            ? [node]
+            : [...node.querySelectorAll('.chat-message[data-message-id]')]
+          for (const card of cards) {
+            const message = game.messages.get(card.dataset.messageId)
+            if (message) addParadoxLabels(message, card)
+          }
+        }
+      }
+    }).observe(document.body, { childList: true, subtree: true })
+  })
 }
