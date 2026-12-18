@@ -113,6 +113,7 @@ async function askSpell({ actor, sphereLabel, sphereValue, isRote }) {
             skill: el.querySelector('#skillSelect').value,
             rote: el.querySelector('#rote').checked,
             quintessence: pool.quintessence,
+            tools: pool.tools,
             difficulty: Math.max(0, parseInt(el.querySelector('#inputDifficulty').value) || 0),
             rollMode: el.querySelector('[name="rollMode"]').value
           }
@@ -131,7 +132,8 @@ function readPool(el, sphereValue) {
   const skillValue = Number(el.querySelector('#skillSelect').selectedOptions[0]?.dataset.value) || 0
   const rote = el.querySelector('#rote').checked ? 1 : 0
   const quintessence = Math.max(0, Math.trunc(el.querySelector('#inputQuintessence').valueAsNumber) || 0)
-  return { quintessence, pool: sphereValue + skillValue + rote + quintessence }
+  const tools = Math.max(0, Math.trunc(el.querySelector('#inputTools').valueAsNumber) || 0)
+  return { quintessence, tools, pool: sphereValue + skillValue + rote + quintessence + tools }
 }
 
 function bindDialog(el, sphereValue, paradox) {
@@ -146,6 +148,15 @@ function bindDialog(el, sphereValue, paradox) {
   el.querySelector('#skillSelect').addEventListener('change', update)
   el.querySelector('#rote').addEventListener('change', update)
   quintInput.addEventListener('input', update)
+  const toolsInput = el.querySelector('#inputTools')
+  toolsInput.addEventListener('input', update)
+  el.querySelectorAll('[data-tools]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const delta = button.dataset.tools === 'plus' ? 1 : -1
+      toolsInput.value = Math.max(0, (Math.trunc(toolsInput.valueAsNumber) || 0) + delta)
+      update()
+    })
+  })
   el.querySelectorAll('[data-quintessence]').forEach((button) => {
     button.addEventListener('click', () => {
       const delta = button.dataset.quintessence === 'plus' ? 1 : -1
@@ -176,7 +187,7 @@ export async function rollSpell({ actor, sphere, rote = null }) {
   const skill = input.skill ? skillList(actor).find((s) => s.key === input.skill) : null
   const roteBonus = input.rote ? 1 : 0
   const paradox = Math.max(0, actor.system.paradox?.value ?? 0)
-  const pool = sphereValue + (skill?.value ?? 0) + roteBonus + input.quintessence
+  const pool = sphereValue + (skill?.value ?? 0) + roteBonus + input.quintessence + input.tools
   const { mageDice, paradoxDice } = splitPool(pool, paradox)
 
   const title = skill ? `${sphereLabel} + ${skill.label}` : sphereLabel
@@ -187,6 +198,10 @@ export async function rollSpell({ actor, sphere, rote = null }) {
       label: game.i18n.localize('MAGE5E.Quintessence'),
       value: `+${input.quintessence}`
     })
+  }
+
+  if (input.tools) {
+    activeModifiers.push({ label: game.i18n.localize('MAGE5E.Tools'), value: `+${input.tools}` })
   }
 
   const formula = `${mageDice}d${MAGE_DIE}cs>5 + ${paradoxDice}d${PARADOX_DIE}cs>5`
