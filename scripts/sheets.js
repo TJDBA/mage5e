@@ -3,7 +3,7 @@ import { MortalActorSheet } from '/systems/wod5e/system/actor/mortal-actor-sheet
 import { TraitItemSheet } from '/systems/wod5e/system/item/core/trait-item-sheet.js'
 import { SPHERES } from './models.js'
 import { rollSpell } from './spell-roll.js'
-import { rollParadoxCheck, rollHubris } from './paradox-check.js'
+import { rollParadoxCheck, rollHubris, rollDisassociation } from './paradox-check.js'
 
 const PARADOX_MAX = 5
 
@@ -91,6 +91,12 @@ async function _onHubrisRoll(event) {
   await rollHubris({ actor: this.actor })
 }
 
+async function _onDisassociationRoll(event) {
+  event.preventDefault()
+  if (!hasPermission(this)) return
+  await rollDisassociation({ actor: this.actor })
+}
+
 export class MageActorSheet extends MortalActorSheet {
   static DEFAULT_OPTIONS = {
     classes: ['mage5e'],
@@ -99,6 +105,7 @@ export class MageActorSheet extends MortalActorSheet {
       mageParadoxEmpty: _onParadoxEmpty,
       mageParadoxCheck: _onParadoxCheck,
       mageHubrisRoll: _onHubrisRoll,
+      mageDisassociationRoll: _onDisassociationRoll,
       mageSphereRoll: _onSphereRoll,
       mageSelectSphere: _onSelectSphere,
       mageSelectRote: _onSelectRote,

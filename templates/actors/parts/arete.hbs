@@ -48,7 +48,10 @@
       </div>
       <div class='flex-group-center nogrow'>
         <div class='flexcol resource quiet'>
-          <label class='resource-label field-header'>{{localize 'MAGE5E.Quiet'}}</label>
+          <div class='system-rollable quiet-roll' data-action='mageDisassociationRoll' title="{{localize 'MAGE5E.RollDisassociation'}}">
+            <label class='resource-label field-header'>{{localize 'MAGE5E.Quiet'}}</label>
+            <i class='fa-solid fa-dice-d10'></i>
+          </div>
           <div class='resource-content flexrow flex-center flex-between'>
             <div class='resource-value' data-value='{{ hubris.quiet }}' data-name='system.hubris.quiet'>
               <span class='resource-value-empty quiet-value' data-action='dotCounterEmpty'></span>

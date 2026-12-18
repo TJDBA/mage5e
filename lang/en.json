@@ -56,5 +56,8 @@
   "MAGE5E.LeftoverFailures": "Failures left over: {count}",
   "MAGE5E.BacklashBang": "BACKLASH!",
   "MAGE5E.RollHubris": "Hubris roll",
-  "MAGE5E.RollingHubris": "Hubris roll"
+  "MAGE5E.RollingHubris": "Hubris roll",
+  "MAGE5E.RollDisassociation": "Disassociation roll",
+  "MAGE5E.RollingDisassociation": "Disassociation roll",
+  "MAGE5E.QuietSlip": "The mage's mind took a slip: gain 1 Quiet"
 }

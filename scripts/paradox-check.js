@@ -175,3 +175,27 @@ export async function rollHubris({ actor }) {
   await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }) }, { rollMode })
   return roll
 }
+
+/**
+ * Quiet Disassociation roll, book rule: pool = filled Quiet dots, minimum 1, normal Mage dice, difficulty 1.
+ * No popup. Text only on no successes; Hubris and Quiet are never changed by the roll.
+ */
+export async function rollDisassociation({ actor }) {
+  const pool = hubrisPool(actor.system.hubris?.quiet)
+  const rollMode = game.settings.get('core', 'rollMode')
+
+  const RollClass = getRollClass()
+  const roll = await new RollClass(`${pool}d${MAGE_DIE}cs>5`, actor.system, {
+    system: 'mage',
+    title: game.i18n.localize('MAGE5E.RollingDisassociation'),
+    difficulty: 1,
+    activeModifiers: [],
+    rollMode,
+    [MODULE_ID]: { disassociationRoll: true }
+  }).roll()
+  if (liveResults(roll, MAGE_DIE).filter((r) => r.result > 5).length === 0) {
+    roll.options.flavor = `<p><strong>${game.i18n.localize('MAGE5E.QuietSlip')}</strong></p>`
+  }
+  await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }) }, { rollMode })
+  return roll
+}
