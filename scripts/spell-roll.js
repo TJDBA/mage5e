@@ -114,6 +114,7 @@ async function askSpell({ actor, sphereLabel, sphereValue, isRote }) {
             rote: el.querySelector('#rote').checked,
             quintessence: pool.quintessence,
             tools: pool.tools,
+            misc: pool.misc,
             difficulty: Math.max(0, parseInt(el.querySelector('#inputDifficulty').value) || 0),
             rollMode: el.querySelector('[name="rollMode"]').value
           }
@@ -133,7 +134,8 @@ function readPool(el, sphereValue) {
   const rote = el.querySelector('#rote').checked ? 1 : 0
   const quintessence = Math.max(0, Math.trunc(el.querySelector('#inputQuintessence').valueAsNumber) || 0)
   const tools = Math.max(0, Math.trunc(el.querySelector('#inputTools').valueAsNumber) || 0)
-  return { quintessence, tools, pool: sphereValue + skillValue + rote + quintessence + tools }
+  const misc = Math.trunc(el.querySelector('#inputMisc').valueAsNumber) || 0
+  return { quintessence, tools, misc, pool: sphereValue + skillValue + rote + quintessence + tools + misc }
 }
 
 function bindDialog(el, sphereValue, paradox) {
@@ -154,6 +156,15 @@ function bindDialog(el, sphereValue, paradox) {
     button.addEventListener('click', () => {
       const delta = button.dataset.tools === 'plus' ? 1 : -1
       toolsInput.value = Math.max(0, (Math.trunc(toolsInput.valueAsNumber) || 0) + delta)
+      update()
+    })
+  })
+  const miscInput = el.querySelector('#inputMisc')
+  miscInput.addEventListener('input', update)
+  el.querySelectorAll('[data-misc]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const delta = button.dataset.misc === 'plus' ? 1 : -1
+      miscInput.value = (Math.trunc(miscInput.valueAsNumber) || 0) + delta
       update()
     })
   })
@@ -187,7 +198,7 @@ export async function rollSpell({ actor, sphere, rote = null }) {
   const skill = input.skill ? skillList(actor).find((s) => s.key === input.skill) : null
   const roteBonus = input.rote ? 1 : 0
   const paradox = Math.max(0, actor.system.paradox?.value ?? 0)
-  const pool = sphereValue + (skill?.value ?? 0) + roteBonus + input.quintessence + input.tools
+  const pool = sphereValue + (skill?.value ?? 0) + roteBonus + input.quintessence + input.tools + input.misc
   const { mageDice, paradoxDice } = splitPool(pool, paradox)
 
   const title = skill ? `${sphereLabel} + ${skill.label}` : sphereLabel
@@ -202,6 +213,11 @@ export async function rollSpell({ actor, sphere, rote = null }) {
 
   if (input.tools) {
     activeModifiers.push({ label: game.i18n.localize('MAGE5E.Tools'), value: `+${input.tools}` })
+  }
+
+  if (input.misc) {
+    const sign = input.misc > 0 ? '+' : '-'
+    activeModifiers.push({ label: game.i18n.localize('MAGE5E.Misc'), value: `${sign}${Math.abs(input.misc)}` })
   }
 
   const formula = `${mageDice}d${MAGE_DIE}cs>5 + ${paradoxDice}d${PARADOX_DIE}cs>5`
