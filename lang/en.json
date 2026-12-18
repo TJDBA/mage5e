@@ -40,5 +40,21 @@
   "MAGE5E.NoRoteSelected": "Select a rote to see its details.",
   "MAGE5E.AddRote": "Add a rote",
   "MAGE5E.NewRote": "New {sphere} rote",
-  "MAGE5E.NoPermission": "You do not have permission to change {name}."
+  "MAGE5E.NoPermission": "You do not have permission to change {name}.",
+  "MAGE5E.ParadoxCheck": "Paradox check",
+  "MAGE5E.RollParadox": "Roll Paradox",
+  "MAGE5E.ParadoxBaseDie": "Base die",
+  "MAGE5E.Vulgar": "Vulgar",
+  "MAGE5E.Witnesses": "Witnesses",
+  "MAGE5E.Reach": "Reach",
+  "MAGE5E.ConflictingConsensus": "Conflicting Consensus",
+  "MAGE5E.QuintessenceEmpowerment": "Quintessence Empowerment",
+  "MAGE5E.CheckOptions": "Options",
+  "MAGE5E.TotalDice": "Total dice",
+  "MAGE5E.TotalFailures": "Total failures",
+  "MAGE5E.ParadoxIncreasedTo": "Paradox increased to {score}",
+  "MAGE5E.LeftoverFailures": "Failures left over: {count}",
+  "MAGE5E.BacklashBang": "BACKLASH!",
+  "MAGE5E.RollHubris": "Hubris roll",
+  "MAGE5E.RollingHubris": "Hubris roll"
 }

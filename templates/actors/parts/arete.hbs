@@ -2,6 +2,12 @@
   <div class='flexrow'>
     <div class='avatar-ratings flexcol'>
       <div class='flex-group-center nogrow'>
+        <div class='system-rollable paradox-roll' data-action='mageParadoxCheck' title="{{localize 'MAGE5E.RollParadox'}}">
+          <label class='resource-label field-header'>{{localize 'MAGE5E.Paradox'}}</label>
+          <i class='fa-solid fa-atom'></i>
+        </div>
+      </div>
+      <div class='flex-group-center nogrow'>
         <div class='flexcol resource arete'>
           <label class='resource-label field-header'>{{localize 'MAGE5E.Arete'}}</label>
           <div class='resource-content flexrow flex-center flex-between'>
@@ -22,7 +28,10 @@
     <div class='avatar-details flexcol'>
       <div class='flex-group-center nogrow'>
         <div class='flexcol resource hubris'>
-          <label class='resource-label field-header'>{{localize 'MAGE5E.Hubris'}}</label>
+          <div class='system-rollable hubris-roll' data-action='mageHubrisRoll' title="{{localize 'MAGE5E.RollHubris'}}">
+            <label class='resource-label field-header'>{{localize 'MAGE5E.Hubris'}}</label>
+            <i class='fa-solid fa-dice-d10'></i>
+          </div>
           <div class='resource-content flexrow flex-center flex-between'>
             <div class='resource-value' data-value='{{ hubris.value }}' data-name='system.hubris.value'>
               <span class='resource-value-empty hubris-value' data-action='dotCounterEmpty'></span>

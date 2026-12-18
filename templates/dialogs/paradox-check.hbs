@@ -1,0 +1,27 @@
+<form class='dialog-contents paradox-check-dialog flexcol'>
+  <div class='paradox-base flex-group-center'>
+    <b>{{localize 'MAGE5E.ParadoxBaseDie'}}</b>
+  </div>
+
+  <div class='paradox-options flexcol'>
+    {{#each options}}
+      <label class='checkbox'>
+        <input type='checkbox' id='{{ this.id }}' />
+        {{ this.label }} (+{{ this.value }})
+      </label>
+    {{/each}}
+  </div>
+
+  <div class='form-group'>
+    <label for='inputQuintessence'>{{localize 'MAGE5E.QuintessenceEmpowerment'}}</label>
+    <div class='flexrow'>
+      <i class='fas fa-minus dialog-control dialog-minus' data-quintessence='minus'></i>
+      <input type='number' min='0' step='1' id='inputQuintessence' value='0' />
+      <i class='fas fa-plus dialog-control dialog-plus' data-quintessence='plus'></i>
+    </div>
+  </div>
+
+  <div class='paradox-total flex-group-center'>
+    <b>{{localize 'MAGE5E.TotalDice'}}: <span id='paradoxTotal'>1</span></b>
+  </div>
+</form>

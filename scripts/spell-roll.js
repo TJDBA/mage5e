@@ -223,11 +223,12 @@ function addParadoxLabels(message, html) {
     const root = html instanceof HTMLElement ? html : html?.[0]
     const roll = message.rolls?.[0]
     if (!root?.querySelector || !roll?.terms) return
+    // Paradox checks and Hubris rolls carry Mage dice too, but are not spell rolls
+    if (roll.options?.[MODULE_ID]?.paradoxCheck || roll.options?.[MODULE_ID]?.hubrisRoll) return
     const counts = countDice(roll.terms)
     // Only Mage spell rolls: they carry Mage or Paradox dice
     if (!counts.diceFound) return
     const base = root.querySelector('.dice-result .roll-result-label')
-    console.log(`${MODULE_ID} | spell label check`, message.id, counts, base ? 'label found' : 'NO label')
     if (!base || base.dataset.mage5eLabels) return
     base.dataset.mage5eLabels = '1'
 

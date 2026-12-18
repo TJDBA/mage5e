@@ -3,6 +3,7 @@ import { MortalActorSheet } from '/systems/wod5e/system/actor/mortal-actor-sheet
 import { TraitItemSheet } from '/systems/wod5e/system/item/core/trait-item-sheet.js'
 import { SPHERES } from './models.js'
 import { rollSpell } from './spell-roll.js'
+import { rollParadoxCheck, rollHubris } from './paradox-check.js'
 
 const PARADOX_MAX = 5
 
@@ -77,12 +78,27 @@ async function _onSphereRoll(event, target) {
   await rollSpell({ actor: this.actor, sphere, rote })
 }
 
+// Roll Paradox button (header and Arete tab) and Hubris roll button
+async function _onParadoxCheck(event) {
+  event.preventDefault()
+  if (!hasPermission(this)) return
+  await rollParadoxCheck({ actor: this.actor })
+}
+
+async function _onHubrisRoll(event) {
+  event.preventDefault()
+  if (!hasPermission(this)) return
+  await rollHubris({ actor: this.actor })
+}
+
 export class MageActorSheet extends MortalActorSheet {
   static DEFAULT_OPTIONS = {
     classes: ['mage5e'],
     actions: {
       mageParadoxChange: _onParadoxChange,
       mageParadoxEmpty: _onParadoxEmpty,
+      mageParadoxCheck: _onParadoxCheck,
+      mageHubrisRoll: _onHubrisRoll,
       mageSphereRoll: _onSphereRoll,
       mageSelectSphere: _onSelectSphere,
       mageSelectRote: _onSelectRote,

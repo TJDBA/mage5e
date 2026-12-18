@@ -33,7 +33,10 @@
           </div>
         </div>
         <div class='flexcol field-section'>
-          <label class='resource-label field-header'>{{localize 'MAGE5E.Paradox'}}</label>
+          <div class='system-rollable paradox-roll' data-action='mageParadoxCheck' title="{{localize 'MAGE5E.RollParadox'}}">
+            <label class='resource-label field-header'>{{localize 'MAGE5E.Paradox'}}</label>
+            <i class='fa-solid fa-atom'></i>
+          </div>
           <div class='flexrow'>
             {{> "modules/mage5e/templates/actors/parts/paradox.hbs"}}
           </div>

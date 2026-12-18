@@ -66,7 +66,8 @@ Hooks.once('init', async () => {
     `modules/${MODULE_ID}/templates/actors/parts/paradox.hbs`,
     `modules/${MODULE_ID}/templates/actors/parts/spheres.hbs`,
     `modules/${MODULE_ID}/templates/actors/parts/arete.hbs`,
-    `modules/${MODULE_ID}/templates/dialogs/spell-roll.hbs`
+    `modules/${MODULE_ID}/templates/dialogs/spell-roll.hbs`,
+    `modules/${MODULE_ID}/templates/dialogs/paradox-check.hbs`
   ])
 
   console.log(`${MODULE_ID} | Registered ${ACTOR_TYPE}, ${itemTypes.join(', ')}`)
